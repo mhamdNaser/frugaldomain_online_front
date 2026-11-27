@@ -1,0 +1,62 @@
+# Frugal Domain Online — static site rules (Apache / LiteSpeed on Hostinger).
+# Copied into build/ by Vite. Keep in sync with docs/TECHNICAL_SEO.md.
+
+Options -Indexes -MultiViews
+DirectorySlash On
+AddDefaultCharset utf-8
+AddType application/manifest+json .webmanifest
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # One URL per page: /x/index.html → /x/ and /x/page.html → /x/page (301).
+  RewriteCond %{THE_REQUEST} \s/+([^?\s]*?)index\.html[\s?]
+  RewriteRule ^ /%1 [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/+([^?\s]+)\.html[\s?]
+  RewriteCond %1 !^404$
+  RewriteRule ^ /%1 [R=301,L]
+  RewriteRule ^404$ - [R=404,L]
+
+  # Trailing slash on a page (not a folder) → canonical URL without it. Also prevents a rewrite loop.
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+  # Site root: pick a language. 302 because the answer depends on the visitor.
+  RewriteCond %{HTTP:Accept-Language} ^ar [NC]
+  RewriteRule ^$ /ar/ [R=302,L]
+  RewriteRule ^$ /en/ [R=302,L]
+
+  # Extensionless page URLs → prerendered .html files.
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.+)$ $1.html [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+  Header always set X-Frame-Options "DENY"
+  # Google hosts are only contacted after the visitor accepts analytics (see src/analytics.ts).
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self'; img-src 'self' data: blob: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+  # HSTS only when served over HTTPS. Add includeSubDomains/preload only after every subdomain is HTTPS.
+  Header always set Strict-Transport-Security "max-age=31536000" "expr=%{HTTPS} == 'on'"
+
+  # Hashed bundles never change: cache for a year.
+  <If "%{REQUEST_URI} =~ m#^/assets/#">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </If>
+  # HTML must be revalidated so a deploy is picked up immediately.
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  <FilesMatch "^(robots\.txt|sitemap\.xml|favicon\.svg|site\.webmanifest|og-image\.png|apple-touch-icon\.png|icon-.+\.png)$">
+    Header set Cache-Control "public, max-age=3600"
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml text/javascript application/javascript application/json application/xml image/svg+xml
+</IfModule>
