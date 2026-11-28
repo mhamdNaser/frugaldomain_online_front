@@ -1,4 +1,5 @@
 import { useState, type FormEvent } from 'react'
+import { ApiError } from '../../api/client.ts'
 import { useAuthMutation } from '../../api/queries.ts'
 import { t, type Locale } from '../../i18n.ts'
 import { pathFor, type AccountPage } from '../../routes.ts'
@@ -23,6 +24,17 @@ function FormStatus({ locale, error }: { locale: Locale; error: unknown }) {
   )
 }
 
+/** After sign-in/up, or when the session is already signed in, go to the account page. */
+const toAccount = (locale: Locale) => {
+  const go = () => window.location.assign(link(locale, 'overview'))
+  return {
+    onSuccess: go,
+    onError: (e: unknown) => {
+      if (e instanceof ApiError && e.code === 'already_authenticated') go()
+    },
+  }
+}
+
 export function LoginForm({ locale }: { locale: Locale }) {
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
@@ -33,10 +45,7 @@ export function LoginForm({ locale }: { locale: Locale }) {
 
   function submit(event: FormEvent) {
     event.preventDefault()
-    login.mutate(
-      { email, password },
-      { onSuccess: () => window.location.assign(link(locale, 'overview')) },
-    )
+    login.mutate({ email, password }, toAccount(locale))
   }
 
   return (
@@ -88,10 +97,7 @@ export function RegisterForm({ locale }: { locale: Locale }) {
 
   function submit(event: FormEvent) {
     event.preventDefault()
-    register.mutate(
-      { ...form, locale },
-      { onSuccess: () => window.location.assign(link(locale, 'overview')) },
-    )
+    register.mutate({ ...form, locale }, toAccount(locale))
   }
 
   return (
