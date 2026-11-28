@@ -1,3 +1,5 @@
+import { execFileSync } from 'node:child_process'
+import { resolve } from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 
 /** Same-origin fetch from inside the page: exactly what the SPA itself would send. */
@@ -147,4 +149,74 @@ test('visitor sends a message through the contact form', async ({ page }) => {
   ])
   expect(response.status()).toBe(202)
   await expect(page.getByText('تم إرسال رسالتك')).toBeVisible()
+})
+
+test('super admin manages the site from the dashboard', async ({ page }) => {
+  const adminEmail = `admin-${Date.now()}@example.com`
+  await page.goto('/en/account/register')
+  await page.getByLabel('Name').fill('Site Admin')
+  await page.getByLabel('Email').fill(adminEmail)
+  await page.getByLabel('Password', { exact: true }).fill(password)
+  await page.getByLabel('Confirm password').fill(password)
+  await page.getByRole('button', { name: 'Create account' }).click()
+  await expect(page).toHaveURL(/\/en\/account\/$/)
+
+  // The only way to grant admin: the server-side command.
+  execFileSync('php', ['artisan', 'app:make-admin', adminEmail], {
+    cwd: resolve(import.meta.dirname, '../../backend'),
+    env: { ...process.env, DB_DATABASE: 'fdonline_e2e' },
+  })
+
+  await page.reload()
+  await page.getByRole('link', { name: 'Dashboard' }).click()
+  await expect(page).toHaveURL(/\/en\/admin\/$/)
+  await expect(page.getByText('Unread messages')).toBeVisible()
+
+  // The message sent by the contact journey is in the inbox.
+  await page.getByRole('link', { name: /Messages/ }).click()
+  await expect(page.getByText('اقتراح أداة')).toBeVisible()
+  await page.getByRole('button', { name: 'Mark as read' }).first().click()
+  await expect(
+    page.getByRole('button', { name: 'Mark as unread' }).first(),
+  ).toBeVisible()
+
+  // Users list and search.
+  await page.getByRole('link', { name: 'Users' }).click()
+  await page.getByLabel('Search by name or email').fill(email)
+  await expect(
+    page.getByRole('cell', { name: email, exact: true }),
+  ).toBeVisible()
+
+  // Security log shows the failed sign-in from the earlier journey.
+  await page.getByRole('link', { name: 'Security log' }).click()
+  await page.getByLabel('Event').selectOption('login_failed')
+  await expect(
+    page.getByRole('cell', { name: 'Failed sign-in' }).first(),
+  ).toBeVisible()
+})
+
+test('spin wheel: spin, see a winner, verify fairness, share link restores the list', async ({
+  page,
+  context,
+}) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await page.goto('/en/tools/spin-wheel')
+  await page.getByLabel('Add an entry…').fill('Zed')
+  await page.getByRole('button', { name: 'Add', exact: true }).click()
+  await page.getByRole('button', { name: 'Spin the wheel' }).click()
+  await expect(page.getByText('Winner', { exact: true })).toBeVisible()
+
+  await page.getByRole('tab', { name: 'Fairness' }).click()
+  await page.getByRole('button', { name: 'Verify this result' }).click()
+  await expect(page.getByText(/^Verified:/)).toBeVisible()
+
+  // Share link: list travels in the #fragment, which never reaches the server.
+  await context.grantPermissions(['clipboard-read', 'clipboard-write'])
+  await page.getByRole('tab', { name: 'Options' }).click()
+  await page.getByRole('button', { name: 'Copy share link' }).click()
+  const link = await page.evaluate(() => navigator.clipboard.readText())
+  expect(link).toMatch(/\/en\/tools\/spin-wheel#w=/)
+  const fresh = await context.newPage()
+  await fresh.goto(link)
+  await expect(fresh.getByText('Zed', { exact: true }).first()).toBeVisible()
 })

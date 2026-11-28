@@ -4,7 +4,8 @@ import { t, type Locale } from '../../i18n.ts'
 import { pathFor, type AccountPage } from '../../routes.ts'
 import { fieldError, formError } from './errors.ts'
 import { Field } from './Field.tsx'
-import { useHydrated, useSearchParam } from './useSearchParam.ts'
+import { useResetLink } from './resetLink.ts'
+import { useHydrated } from './useSearchParam.ts'
 
 const link = (locale: Locale, page: AccountPage) =>
   pathFor({ kind: 'account', locale, page })
@@ -173,11 +174,10 @@ export function ForgotPasswordForm({ locale }: { locale: Locale }) {
 }
 
 export function ResetPasswordForm({ locale }: { locale: Locale }) {
-  // Token and email arrive in the query string from the email link.
-  const token = useSearchParam('token')
-  const email = useSearchParam('email')
+  // Token and email came in the email link; main.tsx already removed them from the URL.
+  const captured = useResetLink()
   const hydrated = useHydrated()
-  const resetLink = hydrated ? { token: token ?? '', email: email ?? '' } : null
+  const resetLink = hydrated ? (captured ?? { token: '', email: '' }) : null
   const [password, setPassword] = useState('')
   const [confirmation, setConfirmation] = useState('')
   const reset = useAuthMutation<{

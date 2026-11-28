@@ -1,5 +1,8 @@
-// Google Analytics 4, loaded ONLY after the visitor accepts (no cookies or requests before).
-// Configure with VITE_GA_MEASUREMENT_ID in frontend/.env; empty = analytics fully off.
+// Google Tag Manager (preferred) or Google Analytics 4, loaded ONLY after the visitor accepts
+// (no cookies or requests before). Configure in frontend/.env:
+//   VITE_GTM_ID=GTM-XXXXXXX            → loads the GTM container (configure the GA4 tag inside GTM)
+//   VITE_GA_MEASUREMENT_ID=G-XXXXXXXX  → loads GA4 directly (used only when no GTM id is set)
+// Both empty = analytics fully off, no banner.
 
 declare global {
   interface Window {
@@ -8,9 +11,16 @@ declare global {
   }
 }
 
-const ID_PATTERN = /^G-[A-Z0-9]{4,12}$/
-const raw = String(import.meta.env.VITE_GA_MEASUREMENT_ID ?? '').trim()
-export const gaMeasurementId: string | null = ID_PATTERN.test(raw) ? raw : null
+const GTM_PATTERN = /^GTM-[A-Z0-9]{4,12}$/
+const GA_PATTERN = /^G-[A-Z0-9]{4,12}$/
+const gtm = String(import.meta.env.VITE_GTM_ID ?? '').trim()
+const ga = String(import.meta.env.VITE_GA_MEASUREMENT_ID ?? '').trim()
+/** The container/measurement id to load after consent, or null when analytics is off. */
+export const analyticsId: string | null = GTM_PATTERN.test(gtm)
+  ? gtm
+  : GA_PATTERN.test(ga)
+    ? ga
+    : null
 
 export type Consent = 'granted' | 'denied'
 const KEY = 'fd:analytics-consent'
@@ -43,6 +53,7 @@ export function safePageLocation(href: string): string {
 
 export function loadAnalytics(id: string): void {
   if (window.gtag) return
+  if (GTM_PATTERN.test(id)) return loadTagManager(id)
   window.dataLayer = window.dataLayer ?? []
   // gtag.js requires the real `arguments` object, not an array.
   window.gtag = function gtag() {
@@ -65,6 +76,30 @@ export function loadAnalytics(id: string): void {
   const script = document.createElement('script')
   script.async = true
   script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`
+  document.head.appendChild(script)
+}
+
+/**
+ * GTM container. Consent defaults are pushed first so every tag inside GTM sees them.
+ * Note for GTM setup: the CSP blocks "Custom HTML" tags (no unsafe-inline) — use the
+ * built-in Google Analytics: GA4 tag only.
+ */
+function loadTagManager(id: string): void {
+  window.dataLayer = window.dataLayer ?? []
+  window.gtag = function gtag() {
+    // eslint-disable-next-line prefer-rest-params -- Google's gtag contract needs `arguments`
+    window.dataLayer!.push(arguments)
+  }
+  window.gtag('consent', 'default', {
+    analytics_storage: 'granted',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+  })
+  window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' })
+  const script = document.createElement('script')
+  script.async = true
+  script.src = `https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(id)}`
   document.head.appendChild(script)
 }
 

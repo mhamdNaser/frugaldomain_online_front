@@ -1,7 +1,7 @@
 import { fireEvent, render, screen } from '@testing-library/react'
 import { expect, test } from 'vitest'
-import ImageCompressor from './ImageCompressor.tsx'
-import QrCodeGenerator from './QrCodeGenerator.tsx'
+import ImageCompressor from './image-compressor/ImageCompressor.tsx'
+import QrCodeGenerator from './qr-code-generator/QrCodeGenerator.tsx'
 
 test('QR: empty state, then a preview once text is typed', () => {
   render(<QrCodeGenerator locale="en" />)

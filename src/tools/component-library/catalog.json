@@ -1,0 +1,3258 @@
+[
+  {
+    "slug": "users-directory-table",
+    "category": "tables",
+    "name": {
+      "en": "Users directory table",
+      "ar": "جدول دليل المستخدمين"
+    },
+    "summary": {
+      "en": "Searchable people list with roles, status chips and row actions.",
+      "ar": "قائمة أشخاص قابلة للبحث مع الأدوار وشارات الحالة وإجراءات الصفوف."
+    },
+    "tags": ["users", "directory", "search", "admin"],
+    "height": 520,
+    "bytes": 16851
+  },
+  {
+    "slug": "sortable-data-table",
+    "category": "tables",
+    "name": {
+      "en": "Sortable data table",
+      "ar": "جدول قابل للفرز"
+    },
+    "summary": {
+      "en": "Click any header to sort - ascending, descending, numeric aware.",
+      "ar": "انقر أي ترويسة للفرز تصاعديًا أو تنازليًا، مع مراعاة القيم الرقمية."
+    },
+    "tags": ["table", "sort", "vanilla-js"],
+    "height": 500,
+    "bytes": 8400
+  },
+  {
+    "slug": "transactions-ledger-table",
+    "category": "tables",
+    "name": {
+      "en": "Transactions ledger",
+      "ar": "جدول الحركات المالية"
+    },
+    "summary": {
+      "en": "Money in, money out - signed amounts and settlement state.",
+      "ar": "أموال داخلة وأموال خارجة، بمبالغ موقّعة وحالة تسوية."
+    },
+    "tags": ["finance", "transactions", "ledger"],
+    "height": 500,
+    "bytes": 7886
+  },
+  {
+    "slug": "invoice-line-items-table",
+    "category": "tables",
+    "name": {
+      "en": "Invoice line items",
+      "ar": "جدول بنود الفاتورة"
+    },
+    "summary": {
+      "en": "Billing lines with quantity, rate and a totals block.",
+      "ar": "بنود الفوترة مع الكمية والسعر وكتلة للإجماليات."
+    },
+    "tags": ["invoice", "billing", "totals"],
+    "height": 560,
+    "bytes": 7430
+  },
+  {
+    "slug": "orders-status-table",
+    "category": "tables",
+    "name": {
+      "en": "Orders status table",
+      "ar": "جدول حالات الطلبات"
+    },
+    "summary": {
+      "en": "Order pipeline with fulfilment state and a filter bar.",
+      "ar": "مسار الطلبات مع حالة التنفيذ وشريط تصفية."
+    },
+    "tags": ["orders", "ecommerce", "filters"],
+    "height": 560,
+    "bytes": 11363
+  },
+  {
+    "slug": "inventory-stock-table",
+    "category": "tables",
+    "name": {
+      "en": "Inventory stock levels",
+      "ar": "جدول مستويات المخزون"
+    },
+    "summary": {
+      "en": "Stock on hand with a level bar and a reorder warning.",
+      "ar": "المخزون المتوفر مع شريط للمستوى وتنبيه لإعادة الطلب."
+    },
+    "tags": ["inventory", "stock", "warehouse"],
+    "height": 540,
+    "bytes": 10131
+  },
+  {
+    "slug": "leaderboard-rank-table",
+    "category": "tables",
+    "name": {
+      "en": "Leaderboard table",
+      "ar": "جدول المتصدرين"
+    },
+    "summary": {
+      "en": "Ranked standings with medals, movement and points.",
+      "ar": "ترتيب المتسابقين مع الميداليات والتحرك والنقاط."
+    },
+    "tags": ["leaderboard", "ranking", "gamification"],
+    "height": 540,
+    "bytes": 10661
+  },
+  {
+    "slug": "pricing-comparison-table",
+    "category": "tables",
+    "name": {
+      "en": "Pricing comparison table",
+      "ar": "جدول مقارنة الباقات"
+    },
+    "summary": {
+      "en": "Plan feature matrix with a highlighted recommended column.",
+      "ar": "مصفوفة ميزات الباقات مع عمود مُوصى به ومميّز."
+    },
+    "tags": ["pricing", "comparison", "saas"],
+    "height": 620,
+    "bytes": 7985
+  },
+  {
+    "slug": "subscription-billing-table",
+    "category": "tables",
+    "name": {
+      "en": "Subscription billing table",
+      "ar": "جدول الاشتراكات والفوترة"
+    },
+    "summary": {
+      "en": "Active subscriptions, renewal dates and MRR per customer.",
+      "ar": "الاشتراكات النشطة ومواعيد التجديد والإيراد الشهري المتكرر لكل عميل."
+    },
+    "tags": ["billing", "subscriptions", "saas", "mrr"],
+    "height": 520,
+    "bytes": 10429
+  },
+  {
+    "slug": "support-tickets-table",
+    "category": "tables",
+    "name": {
+      "en": "Support tickets queue",
+      "ar": "جدول تذاكر الدعم"
+    },
+    "summary": {
+      "en": "Ticket queue with priority stripes and SLA countdowns.",
+      "ar": "طابور تذاكر بأشرطة أولوية وعدّاد تنازلي لـ SLA."
+    },
+    "tags": ["support", "tickets", "sla", "helpdesk"],
+    "height": 540,
+    "bytes": 10491
+  },
+  {
+    "slug": "selectable-rows-table",
+    "category": "tables",
+    "name": {
+      "en": "Selectable rows with bulk bar",
+      "ar": "جدول بتحديد متعدد"
+    },
+    "summary": {
+      "en": "Row checkboxes, a select-all header and a bulk action bar.",
+      "ar": "مربعات اختيار للصفوف، وتحديد الكل في الترويسة، وشريط إجراءات جماعية."
+    },
+    "tags": ["selection", "bulk-actions", "checkbox"],
+    "height": 560,
+    "bytes": 12021
+  },
+  {
+    "slug": "expandable-rows-table",
+    "category": "tables",
+    "name": {
+      "en": "Expandable detail rows",
+      "ar": "جدول بصفوف قابلة للتوسيع"
+    },
+    "summary": {
+      "en": "Click a row to reveal its detail panel underneath.",
+      "ar": "انقر صفًا لتكشف لوحة تفاصيله أسفله."
+    },
+    "tags": ["expandable", "accordion", "details"],
+    "height": 560,
+    "bytes": 10523
+  },
+  {
+    "slug": "compact-dense-table",
+    "category": "tables",
+    "name": {
+      "en": "Compact dense table",
+      "ar": "جدول مضغوط كثيف"
+    },
+    "summary": {
+      "en": "Maximum rows per screen - for operators, not for browsing.",
+      "ar": "أكبر عدد من الصفوف في الشاشة، للمشغّلين لا للتصفح."
+    },
+    "tags": ["dense", "compact", "monospace", "operations"],
+    "height": 520,
+    "bytes": 9176
+  },
+  {
+    "slug": "analytics-sparkline-table",
+    "category": "tables",
+    "name": {
+      "en": "Analytics table with sparklines",
+      "ar": "جدول تحليلات مع رسوم مصغرة"
+    },
+    "summary": {
+      "en": "Per-row trend charts beside the totals.",
+      "ar": "مخططات اتجاه لكل صف بجانب الإجماليات."
+    },
+    "tags": ["analytics", "sparkline", "trends", "svg"],
+    "alsoIn": ["dashboards"],
+    "height": 520,
+    "bytes": 16741
+  },
+  {
+    "slug": "audit-log-table",
+    "category": "tables",
+    "name": {
+      "en": "Audit log table",
+      "ar": "جدول سجل التدقيق"
+    },
+    "summary": {
+      "en": "Who did what, to which record, from where.",
+      "ar": "من فعل ماذا، وبأي سجل، ومن أين."
+    },
+    "tags": ["audit", "security", "logs", "compliance"],
+    "height": 540,
+    "bytes": 11662
+  },
+  {
+    "slug": "api-keys-table",
+    "category": "tables",
+    "name": {
+      "en": "API keys table",
+      "ar": "جدول مفاتيح الواجهة البرمجية"
+    },
+    "summary": {
+      "en": "Masked secrets with reveal, copy and last-used.",
+      "ar": "أسرار مُقنّعة مع إظهار ونسخ وآخر استخدام."
+    },
+    "tags": ["api", "keys", "security", "developer"],
+    "height": 520,
+    "bytes": 11099
+  },
+  {
+    "slug": "server-status-table",
+    "category": "tables",
+    "name": {
+      "en": "Server status table",
+      "ar": "جدول حالة الخوادم"
+    },
+    "summary": {
+      "en": "Fleet health with CPU, memory and uptime meters.",
+      "ar": "صحة الخوادم مع مقاييس المعالج والذاكرة ومدة التشغيل."
+    },
+    "tags": ["monitoring", "servers", "devops", "status"],
+    "alsoIn": ["dashboards"],
+    "theme": "dark",
+    "height": 540,
+    "bytes": 10081
+  },
+  {
+    "slug": "project-tasks-table",
+    "category": "tables",
+    "name": {
+      "en": "Project tasks table",
+      "ar": "جدول مهام المشروع"
+    },
+    "summary": {
+      "en": "Task list with assignee, due date and progress.",
+      "ar": "قائمة مهام مع المكلَّف وتاريخ الاستحقاق والتقدم."
+    },
+    "tags": ["tasks", "project", "checklist", "progress"],
+    "height": 540,
+    "bytes": 10544
+  },
+  {
+    "slug": "crypto-market-table",
+    "category": "tables",
+    "name": {
+      "en": "Crypto market table",
+      "ar": "جدول سوق العملات الرقمية"
+    },
+    "summary": {
+      "en": "Live prices, 24h change and market cap on a dark board.",
+      "ar": "أسعار حية وتغيّر 24 ساعة والقيمة السوقية على لوحة داكنة."
+    },
+    "tags": ["crypto", "market", "finance", "dark"],
+    "theme": "dark",
+    "height": 540,
+    "bytes": 14493
+  },
+  {
+    "slug": "stock-watchlist-table",
+    "category": "tables",
+    "name": {
+      "en": "Stock watchlist",
+      "ar": "جدول قائمة متابعة الأسهم"
+    },
+    "summary": {
+      "en": "Watchlist rows with bid, ask, spread and day range.",
+      "ar": "صفوف قائمة المتابعة مع سعر الطلب والعرض والفارق ونطاق اليوم."
+    },
+    "tags": ["stocks", "watchlist", "trading"],
+    "height": 520,
+    "bytes": 8427
+  },
+  {
+    "slug": "employee-directory-table",
+    "category": "tables",
+    "name": {
+      "en": "Employee directory",
+      "ar": "جدول دليل الموظفين"
+    },
+    "summary": {
+      "en": "Staff list grouped by department with contact shortcuts.",
+      "ar": "قائمة الموظفين مجمّعة حسب القسم مع اختصارات للتواصل."
+    },
+    "tags": ["hr", "directory", "employees", "contacts"],
+    "height": 560,
+    "bytes": 13255
+  },
+  {
+    "slug": "file-manager-table",
+    "category": "tables",
+    "name": {
+      "en": "File manager list",
+      "ar": "جدول مدير الملفات"
+    },
+    "summary": {
+      "en": "Folders first, then files, with a breadcrumb path.",
+      "ar": "المجلدات أولًا ثم الملفات، مع مسار تنقّل."
+    },
+    "tags": ["files", "manager", "breadcrumb", "storage"],
+    "height": 560,
+    "bytes": 11687
+  },
+  {
+    "slug": "email-campaign-table",
+    "category": "tables",
+    "name": {
+      "en": "Email campaign results",
+      "ar": "جدول نتائج الحملات البريدية"
+    },
+    "summary": {
+      "en": "Sends, opens and clicks as rates rather than raw counts.",
+      "ar": "الإرسال والفتح والنقر كنسب لا كأعداد خام."
+    },
+    "tags": ["email", "marketing", "campaigns", "rates"],
+    "alsoIn": ["dashboards"],
+    "height": 540,
+    "bytes": 9789
+  },
+  {
+    "slug": "seo-keywords-table",
+    "category": "tables",
+    "name": {
+      "en": "SEO keyword rankings",
+      "ar": "جدول ترتيب الكلمات المفتاحية"
+    },
+    "summary": {
+      "en": "Position, movement, volume and the ranking URL.",
+      "ar": "الترتيب والتحرك وحجم البحث والرابط المتصدر."
+    },
+    "tags": ["seo", "keywords", "rankings", "marketing"],
+    "height": 540,
+    "bytes": 10724
+  },
+  {
+    "slug": "bug-tracker-table",
+    "category": "tables",
+    "name": {
+      "en": "Bug tracker table",
+      "ar": "جدول تتبع الأخطاء"
+    },
+    "summary": {
+      "en": "Issues with severity, labels, reporter and age.",
+      "ar": "مشكلات مع الخطورة والتصنيفات والمُبلّغ والعمر."
+    },
+    "tags": ["issues", "bugs", "engineering", "triage"],
+    "height": 540,
+    "bytes": 11698
+  },
+  {
+    "slug": "shipment-tracking-table",
+    "category": "tables",
+    "name": {
+      "en": "Shipment tracking table",
+      "ar": "جدول تتبع الشحنات"
+    },
+    "summary": {
+      "en": "Every shipment with an inline progress track from pickup to delivery.",
+      "ar": "كل شحنة مع مسار تقدم مضمّن من الاستلام حتى التسليم."
+    },
+    "tags": ["logistics", "shipping", "tracking", "progress"],
+    "height": 560,
+    "bytes": 9683
+  },
+  {
+    "slug": "student-grades-table",
+    "category": "tables",
+    "name": {
+      "en": "Student grades table",
+      "ar": "جدول درجات الطلاب"
+    },
+    "summary": {
+      "en": "Marks per assessment with a weighted final grade.",
+      "ar": "علامات كل تقييم مع درجة نهائية موزونة."
+    },
+    "tags": ["education", "grades", "school", "gradebook"],
+    "height": 540,
+    "bytes": 9743
+  },
+  {
+    "slug": "attendance-grid-table",
+    "category": "tables",
+    "name": {
+      "en": "Attendance grid",
+      "ar": "جدول الحضور"
+    },
+    "summary": {
+      "en": "A month of attendance as a dot grid per person.",
+      "ar": "شهر من الحضور كشبكة نقاط لكل شخص."
+    },
+    "tags": ["hr", "attendance", "calendar", "grid"],
+    "height": 520,
+    "bytes": 12022
+  },
+  {
+    "slug": "expense-claims-table",
+    "category": "tables",
+    "name": {
+      "en": "Expense claims table",
+      "ar": "جدول مطالبات المصاريف"
+    },
+    "summary": {
+      "en": "Claims with receipts, approval state and inline approve.",
+      "ar": "مطالبات مع الإيصالات وحالة الاعتماد واعتماد مباشر."
+    },
+    "tags": ["finance", "expenses", "approval", "workflow"],
+    "height": 540,
+    "bytes": 12498
+  },
+  {
+    "slug": "payroll-run-table",
+    "category": "tables",
+    "name": {
+      "en": "Payroll run table",
+      "ar": "جدول مسير الرواتب"
+    },
+    "summary": {
+      "en": "Gross, deductions and net pay with a run summary.",
+      "ar": "الإجمالي والاستقطاعات وصافي الأجر مع ملخص للمسير."
+    },
+    "tags": ["payroll", "hr", "finance", "salary"],
+    "height": 540,
+    "bytes": 8860
+  },
+  {
+    "slug": "hotel-bookings-table",
+    "category": "tables",
+    "name": {
+      "en": "Hotel bookings table",
+      "ar": "جدول حجوزات الفندق"
+    },
+    "summary": {
+      "en": "Reservations with stay dates, room type and balance.",
+      "ar": "حجوزات مع تواريخ الإقامة ونوع الغرفة والرصيد."
+    },
+    "tags": ["hotel", "bookings", "hospitality", "reservations"],
+    "height": 540,
+    "bytes": 11970
+  },
+  {
+    "slug": "flight-schedule-table",
+    "category": "tables",
+    "name": {
+      "en": "Flight schedule board",
+      "ar": "جدول مواعيد الرحلات"
+    },
+    "summary": {
+      "en": "Departures board with gate, status and delay.",
+      "ar": "لوحة المغادرة مع البوابة والحالة والتأخير."
+    },
+    "tags": ["travel", "flights", "schedule", "dark"],
+    "theme": "dark",
+    "height": 520,
+    "bytes": 7808
+  },
+  {
+    "slug": "restaurant-menu-table",
+    "category": "tables",
+    "name": {
+      "en": "Restaurant menu table",
+      "ar": "جدول قائمة المطعم"
+    },
+    "summary": {
+      "en": "Dishes with dietary marks, calories and price.",
+      "ar": "أطباق مع العلامات الغذائية والسعرات والسعر."
+    },
+    "tags": ["restaurant", "menu", "food", "pricing"],
+    "height": 560,
+    "bytes": 8620
+  },
+  {
+    "slug": "property-listings-table",
+    "category": "tables",
+    "name": {
+      "en": "Property listings table",
+      "ar": "جدول العقارات"
+    },
+    "summary": {
+      "en": "Listings with a drawn thumbnail, price and price per m².",
+      "ar": "عقارات مع صورة مصغرة مرسومة والسعر وسعر المتر المربع."
+    },
+    "tags": ["real-estate", "listings", "property"],
+    "height": 560,
+    "bytes": 10134
+  },
+  {
+    "slug": "applicants-pipeline-table",
+    "category": "tables",
+    "name": {
+      "en": "Applicants pipeline table",
+      "ar": "جدول مسار المتقدمين"
+    },
+    "summary": {
+      "en": "Candidates with an inline stage tracker and score.",
+      "ar": "مرشحون مع متتبّع مراحل مضمّن وتقييم."
+    },
+    "tags": ["hiring", "recruitment", "pipeline", "hr"],
+    "height": 560,
+    "bytes": 16047
+  },
+  {
+    "slug": "fleet-vehicles-table",
+    "category": "tables",
+    "name": {
+      "en": "Fleet vehicles table",
+      "ar": "جدول أسطول المركبات"
+    },
+    "summary": {
+      "en": "Vehicles with mileage, fuel level and next service.",
+      "ar": "مركبات مع المسافة المقطوعة ومستوى الوقود والصيانة القادمة."
+    },
+    "tags": ["fleet", "vehicles", "maintenance", "logistics"],
+    "height": 540,
+    "bytes": 10617
+  },
+  {
+    "slug": "patient-records-table",
+    "category": "tables",
+    "name": {
+      "en": "Patient records table",
+      "ar": "جدول سجلات المرضى"
+    },
+    "summary": {
+      "en": "Patient list with age, ward, consultant and admission state.",
+      "ar": "قائمة المرضى مع العمر والجناح والطبيب الاستشاري وحالة التنويم."
+    },
+    "tags": ["healthcare", "patients", "records", "clinical"],
+    "height": 540,
+    "bytes": 10609
+  },
+  {
+    "slug": "lab-results-table",
+    "category": "tables",
+    "name": {
+      "en": "Lab results table",
+      "ar": "جدول نتائج المختبر"
+    },
+    "summary": {
+      "en": "Analyte values against reference ranges with high and low flags.",
+      "ar": "قيم التحاليل مقابل النطاقات المرجعية مع علامات الارتفاع والانخفاض."
+    },
+    "tags": ["healthcare", "lab", "results", "clinical"],
+    "height": 560,
+    "bytes": 7947
+  },
+  {
+    "slug": "donations-table",
+    "category": "tables",
+    "name": {
+      "en": "Donations table",
+      "ar": "جدول التبرعات"
+    },
+    "summary": {
+      "en": "Gifts with campaign, method, recurrence and gift aid.",
+      "ar": "تبرعات مع الحملة وطريقة الدفع والتكرار والإعفاء الضريبي."
+    },
+    "tags": ["nonprofit", "donations", "fundraising"],
+    "height": 520,
+    "bytes": 9906
+  },
+  {
+    "slug": "event-attendees-table",
+    "category": "tables",
+    "name": {
+      "en": "Event attendees check-in",
+      "ar": "جدول حضور الفعالية"
+    },
+    "summary": {
+      "en": "Guest list with ticket type and a one-tap check-in.",
+      "ar": "قائمة الضيوف مع نوع التذكرة وتسجيل حضور بلمسة واحدة."
+    },
+    "tags": ["events", "check-in", "tickets", "attendees"],
+    "height": 560,
+    "bytes": 10060
+  },
+  {
+    "slug": "course-progress-table",
+    "category": "tables",
+    "name": {
+      "en": "Course progress table",
+      "ar": "جدول تقدم الدورات"
+    },
+    "summary": {
+      "en": "Enrolled learners with lesson progress and last activity.",
+      "ar": "متعلمون مسجّلون مع تقدم الدروس وآخر نشاط."
+    },
+    "tags": ["education", "lms", "progress", "courses"],
+    "alsoIn": ["dashboards"],
+    "height": 540,
+    "bytes": 12708
+  },
+  {
+    "slug": "suppliers-table",
+    "category": "tables",
+    "name": {
+      "en": "Suppliers table",
+      "ar": "جدول الموردين"
+    },
+    "summary": {
+      "en": "Vendors with rating, lead time and on-time delivery.",
+      "ar": "موردون مع التقييم ومدة التوريد والتسليم في الموعد."
+    },
+    "tags": ["procurement", "suppliers", "vendors", "ratings"],
+    "height": 520,
+    "bytes": 16070
+  },
+  {
+    "slug": "contracts-expiry-table",
+    "category": "tables",
+    "name": {
+      "en": "Contracts and renewals",
+      "ar": "جدول العقود والتجديدات"
+    },
+    "summary": {
+      "en": "Agreements with a countdown to expiry and notice period.",
+      "ar": "اتفاقيات مع عدّ تنازلي حتى الانتهاء ومهلة الإشعار."
+    },
+    "tags": ["legal", "contracts", "renewals", "compliance"],
+    "height": 540,
+    "bytes": 9790
+  },
+  {
+    "slug": "licenses-seats-table",
+    "category": "tables",
+    "name": {
+      "en": "Software licences table",
+      "ar": "جدول تراخيص البرمجيات"
+    },
+    "summary": {
+      "en": "Tool spend with seats used against seats paid for.",
+      "ar": "إنفاق الأدوات مع المقاعد المستخدمة مقابل المدفوعة."
+    },
+    "tags": ["saas", "licences", "it", "spend"],
+    "height": 520,
+    "bytes": 11168
+  },
+  {
+    "slug": "grouped-subtotals-table",
+    "category": "tables",
+    "name": {
+      "en": "Grouped table with subtotals",
+      "ar": "جدول مجمع بمجاميع فرعية"
+    },
+    "summary": {
+      "en": "Rows grouped by region, each group carrying its own subtotal.",
+      "ar": "صفوف مجمّعة حسب المنطقة، لكل مجموعة مجموعها الفرعي."
+    },
+    "tags": ["report", "grouping", "subtotals", "finance"],
+    "height": 580,
+    "bytes": 7356
+  },
+  {
+    "slug": "collapsible-groups-table",
+    "category": "tables",
+    "name": {
+      "en": "Collapsible group table",
+      "ar": "جدول مجموعات قابلة للطي"
+    },
+    "summary": {
+      "en": "Group headers that fold their rows away.",
+      "ar": "ترويسات مجموعات تطوي صفوفها."
+    },
+    "tags": ["grouping", "collapse", "accordion"],
+    "height": 560,
+    "bytes": 8616
+  },
+  {
+    "slug": "frozen-column-table",
+    "category": "tables",
+    "name": {
+      "en": "Frozen first column table",
+      "ar": "جدول بعمود مثبت"
+    },
+    "summary": {
+      "en": "Wide table that scrolls sideways with the labels pinned.",
+      "ar": "جدول عريض يُمرَّر أفقيًا مع تثبيت التسميات."
+    },
+    "tags": ["sticky", "scroll", "wide", "matrix"],
+    "height": 520,
+    "bytes": 8298
+  },
+  {
+    "slug": "editable-cells-table",
+    "category": "tables",
+    "name": {
+      "en": "Editable cells table",
+      "ar": "جدول بخلايا قابلة للتحرير"
+    },
+    "summary": {
+      "en": "Edit in place, with a dirty marker and a save bar.",
+      "ar": "تحرير في المكان، مع علامة تعديل وشريط حفظ."
+    },
+    "tags": ["editable", "inline-edit", "crud", "grid"],
+    "height": 560,
+    "bytes": 8094
+  },
+  {
+    "slug": "responsive-stacked-table",
+    "category": "tables",
+    "name": {
+      "en": "Responsive stacked table",
+      "ar": "جدول متجاوب متراص"
+    },
+    "summary": {
+      "en": "A table on desktop, a stack of cards on a phone.",
+      "ar": "جدول على سطح المكتب، ومجموعة بطاقات على الهاتف."
+    },
+    "tags": ["responsive", "mobile", "cards", "adaptive"],
+    "height": 600,
+    "bytes": 6941
+  },
+  {
+    "slug": "tree-hierarchy-table",
+    "category": "tables",
+    "name": {
+      "en": "Tree hierarchy table",
+      "ar": "جدول هرمي شجري"
+    },
+    "summary": {
+      "en": "Nested rows with expand arrows and indentation guides.",
+      "ar": "صفوف متداخلة مع أسهم توسيع وخطوط إرشاد للإزاحة."
+    },
+    "tags": ["tree", "hierarchy", "nested", "expand"],
+    "height": 560,
+    "bytes": 9087
+  },
+  {
+    "slug": "timesheet-week-table",
+    "category": "tables",
+    "name": {
+      "en": "Weekly timesheet",
+      "ar": "جدول الدوام الأسبوعي"
+    },
+    "summary": {
+      "en": "Hours per project per weekday with daily and weekly totals.",
+      "ar": "الساعات لكل مشروع في كل يوم عمل مع إجماليات يومية وأسبوعية."
+    },
+    "tags": ["timesheet", "hours", "projects", "billing"],
+    "height": 540,
+    "bytes": 7629
+  },
+  {
+    "slug": "feature-matrix-table",
+    "category": "tables",
+    "name": {
+      "en": "Feature matrix table",
+      "ar": "جدول مصفوفة الميزات"
+    },
+    "summary": {
+      "en": "Product comparison with tri-state support marks.",
+      "ar": "مقارنة منتجات بعلامات دعم ثلاثية الحالة."
+    },
+    "tags": ["comparison", "matrix", "features", "product"],
+    "height": 600,
+    "bytes": 11140
+  },
+  {
+    "slug": "release-changelog-table",
+    "category": "tables",
+    "name": {
+      "en": "Release changelog table",
+      "ar": "جدول سجل الإصدارات"
+    },
+    "summary": {
+      "en": "Versions with change type tags and a diff summary.",
+      "ar": "إصدارات مع وسوم نوع التغيير وملخص للفروق."
+    },
+    "tags": ["changelog", "releases", "versions", "developer"],
+    "height": 540,
+    "bytes": 7903
+  },
+  {
+    "slug": "warehouse-picking-table",
+    "category": "tables",
+    "name": {
+      "en": "Warehouse picking list",
+      "ar": "جدول قائمة التجهيز"
+    },
+    "summary": {
+      "en": "Pick list ordered by aisle with quantity check-off.",
+      "ar": "قائمة تجهيز مرتبة حسب الممر مع تأشير الكميات."
+    },
+    "tags": ["warehouse", "picking", "fulfilment", "operations"],
+    "height": 580,
+    "bytes": 9127
+  },
+  {
+    "slug": "sign-in-form",
+    "category": "forms",
+    "name": {
+      "en": "Sign in form",
+      "ar": "نموذج تسجيل الدخول"
+    },
+    "summary": {
+      "en": "Email and password with provider buttons and remember me.",
+      "ar": "بريد إلكتروني وكلمة مرور مع أزرار مزوّدي الدخول وخيار «تذكرني»."
+    },
+    "tags": ["auth", "login", "sign-in"],
+    "height": 620,
+    "bytes": 9182
+  },
+  {
+    "slug": "sign-up-form",
+    "category": "forms",
+    "name": {
+      "en": "Sign up form",
+      "ar": "نموذج إنشاء حساب"
+    },
+    "summary": {
+      "en": "Registration with a live password strength meter.",
+      "ar": "تسجيل حساب مع مقياس حيّ لقوة كلمة المرور."
+    },
+    "tags": ["auth", "register", "password-strength"],
+    "height": 700,
+    "bytes": 10932
+  },
+  {
+    "slug": "password-reset-form",
+    "category": "forms",
+    "name": {
+      "en": "Password reset request",
+      "ar": "نموذج طلب استعادة كلمة المرور"
+    },
+    "summary": {
+      "en": "Single-field reset that never confirms whether an account exists.",
+      "ar": "استعادة بحقل واحد لا تكشف أبدًا عن وجود الحساب."
+    },
+    "tags": ["auth", "password", "reset", "security"],
+    "height": 500,
+    "bytes": 7942
+  },
+  {
+    "slug": "otp-verification-form",
+    "category": "forms",
+    "name": {
+      "en": "One-time code form",
+      "ar": "نموذج رمز التحقق"
+    },
+    "summary": {
+      "en": "Six code boxes that advance, paste and backspace correctly.",
+      "ar": "ستة مربعات للرمز تتقدّم وتقبل اللصق والحذف كما يجب."
+    },
+    "tags": ["auth", "otp", "2fa", "verification"],
+    "height": 520,
+    "bytes": 8576
+  },
+  {
+    "slug": "two-factor-setup-form",
+    "category": "forms",
+    "name": {
+      "en": "Two-factor setup",
+      "ar": "نموذج تفعيل المصادقة الثنائية"
+    },
+    "summary": {
+      "en": "Authenticator pairing with a drawn QR block and backup codes.",
+      "ar": "ربط تطبيق المصادقة مع رمز QR مرسوم ورموز احتياطية."
+    },
+    "tags": ["security", "2fa", "setup", "authenticator"],
+    "height": 700,
+    "bytes": 7973
+  },
+  {
+    "slug": "contact-form",
+    "category": "forms",
+    "name": {
+      "en": "Contact form",
+      "ar": "نموذج تواصل"
+    },
+    "summary": {
+      "en": "Name, email, subject and message with a character counter.",
+      "ar": "الاسم والبريد والموضوع والرسالة مع عدّاد للأحرف."
+    },
+    "tags": ["contact", "message", "support"],
+    "height": 620,
+    "bytes": 7253
+  },
+  {
+    "slug": "newsletter-signup-form",
+    "category": "forms",
+    "name": {
+      "en": "Newsletter signup",
+      "ar": "نموذج الاشتراك بالنشرة"
+    },
+    "summary": {
+      "en": "Inline email capture with topic chips and proof.",
+      "ar": "حقل بريد مدمج مع شارات للمواضيع ودليل اجتماعي."
+    },
+    "tags": ["newsletter", "email", "marketing", "inline"],
+    "height": 420,
+    "bytes": 8951
+  },
+  {
+    "slug": "checkout-payment-form",
+    "category": "forms",
+    "name": {
+      "en": "Checkout payment form",
+      "ar": "نموذج الدفع"
+    },
+    "summary": {
+      "en": "Card details with live formatting and a brand indicator.",
+      "ar": "بيانات البطاقة مع تنسيق حيّ ومؤشر لنوعها."
+    },
+    "tags": ["checkout", "payment", "card", "ecommerce"],
+    "height": 700,
+    "bytes": 8908
+  },
+  {
+    "slug": "shipping-address-form",
+    "category": "forms",
+    "name": {
+      "en": "Shipping address form",
+      "ar": "نموذج عنوان الشحن"
+    },
+    "summary": {
+      "en": "Address entry with country-aware fields and a saved-address picker.",
+      "ar": "إدخال العنوان بحقول تراعي الدولة مع اختيار العناوين المحفوظة."
+    },
+    "tags": ["address", "shipping", "checkout", "ecommerce"],
+    "height": 720,
+    "bytes": 8600
+  },
+  {
+    "slug": "multi-step-wizard-form",
+    "category": "forms",
+    "name": {
+      "en": "Multi-step wizard",
+      "ar": "نموذج متعدد الخطوات"
+    },
+    "summary": {
+      "en": "Three panels behind one step indicator, with working navigation.",
+      "ar": "ثلاث لوحات خلف مؤشر خطوات واحد مع تنقّل فعّال."
+    },
+    "tags": ["wizard", "multi-step", "onboarding", "stepper"],
+    "height": 620,
+    "bytes": 9388
+  },
+  {
+    "slug": "profile-settings-form",
+    "category": "forms",
+    "name": {
+      "en": "Profile settings form",
+      "ar": "نموذج إعدادات الملف الشخصي"
+    },
+    "summary": {
+      "en": "Avatar, name, bio and public profile fields.",
+      "ar": "الصورة الرمزية والاسم والنبذة وحقول الملف العام."
+    },
+    "tags": ["settings", "profile", "account", "avatar"],
+    "height": 700,
+    "bytes": 9165
+  },
+  {
+    "slug": "notification-preferences-form",
+    "category": "forms",
+    "name": {
+      "en": "Notification preferences",
+      "ar": "نموذج تفضيلات الإشعارات"
+    },
+    "summary": {
+      "en": "A channel matrix plus a quiet-hours schedule.",
+      "ar": "مصفوفة قنوات مع جدول لساعات الهدوء."
+    },
+    "tags": ["settings", "notifications", "preferences", "matrix"],
+    "height": 680,
+    "bytes": 9010
+  },
+  {
+    "slug": "billing-plan-form",
+    "category": "forms",
+    "name": {
+      "en": "Plan selection form",
+      "ar": "نموذج اختيار الباقة"
+    },
+    "summary": {
+      "en": "Radio cards for plans with a monthly and yearly switch.",
+      "ar": "بطاقات اختيار للباقات مع مفتاح بين الشهري والسنوي."
+    },
+    "tags": ["billing", "plans", "pricing", "radio"],
+    "height": 640,
+    "bytes": 8602
+  },
+  {
+    "slug": "feedback-rating-form",
+    "category": "forms",
+    "name": {
+      "en": "Feedback rating form",
+      "ar": "نموذج تقييم وملاحظات"
+    },
+    "summary": {
+      "en": "Star rating that reveals the right follow-up question.",
+      "ar": "تقييم بالنجوم يُظهر سؤال المتابعة المناسب."
+    },
+    "tags": ["feedback", "rating", "stars", "survey"],
+    "height": 560,
+    "bytes": 9146
+  },
+  {
+    "slug": "nps-survey-form",
+    "category": "forms",
+    "name": {
+      "en": "NPS survey form",
+      "ar": "نموذج استبيان NPS"
+    },
+    "summary": {
+      "en": "Zero to ten scale with detractor and promoter colouring.",
+      "ar": "مقياس من صفر إلى عشرة بألوان المنتقدين والمروّجين."
+    },
+    "tags": ["survey", "nps", "research", "scale"],
+    "height": 520,
+    "bytes": 7994
+  },
+  {
+    "slug": "job-application-form",
+    "category": "forms",
+    "name": {
+      "en": "Job application form",
+      "ar": "نموذج طلب توظيف"
+    },
+    "summary": {
+      "en": "Applicant details with a CV drop zone and portfolio links.",
+      "ar": "بيانات المتقدّم مع منطقة إفلات للسيرة الذاتية وروابط الأعمال."
+    },
+    "tags": ["hiring", "application", "upload", "careers"],
+    "height": 760,
+    "bytes": 10388
+  },
+  {
+    "slug": "support-ticket-form",
+    "category": "forms",
+    "name": {
+      "en": "Support ticket form",
+      "ar": "نموذج تذكرة دعم"
+    },
+    "summary": {
+      "en": "Issue report with severity, product area and attachments.",
+      "ar": "بلاغ مشكلة مع درجة الخطورة وقسم المنتج والمرفقات."
+    },
+    "tags": ["support", "ticket", "helpdesk", "bug"],
+    "height": 720,
+    "bytes": 8887
+  },
+  {
+    "slug": "appointment-booking-form",
+    "category": "forms",
+    "name": {
+      "en": "Appointment booking form",
+      "ar": "نموذج حجز موعد"
+    },
+    "summary": {
+      "en": "Date picker, time slots and a duration choice.",
+      "ar": "منتقي التاريخ وفترات زمنية واختيار المدة."
+    },
+    "tags": ["booking", "appointment", "calendar", "slots"],
+    "height": 700,
+    "bytes": 8755
+  },
+  {
+    "slug": "event-registration-form",
+    "category": "forms",
+    "name": {
+      "en": "Event registration form",
+      "ar": "نموذج تسجيل في فعالية"
+    },
+    "summary": {
+      "en": "Ticket choice, attendee details and dietary needs.",
+      "ar": "اختيار التذكرة وبيانات الحاضر والاحتياجات الغذائية."
+    },
+    "tags": ["events", "registration", "tickets"],
+    "height": 720,
+    "bytes": 8618
+  },
+  {
+    "slug": "hotel-reservation-form",
+    "category": "forms",
+    "name": {
+      "en": "Hotel reservation form",
+      "ar": "نموذج حجز فندقي"
+    },
+    "summary": {
+      "en": "Dates, guests and room type with a live price estimate.",
+      "ar": "التواريخ والضيوف ونوع الغرفة مع تقدير حيّ للسعر."
+    },
+    "tags": ["hotel", "booking", "travel", "reservation"],
+    "height": 720,
+    "bytes": 10143
+  },
+  {
+    "slug": "flight-search-form",
+    "category": "forms",
+    "name": {
+      "en": "Flight search form",
+      "ar": "نموذج البحث عن رحلات"
+    },
+    "summary": {
+      "en": "Return or one way, with a swap button between the airports.",
+      "ar": "ذهاب وعودة أو ذهاب فقط، مع زر تبديل بين المطارين."
+    },
+    "tags": ["travel", "flights", "search", "booking"],
+    "height": 560,
+    "bytes": 10343
+  },
+  {
+    "slug": "restaurant-reservation-form",
+    "category": "forms",
+    "name": {
+      "en": "Restaurant reservation form",
+      "ar": "نموذج حجز طاولة"
+    },
+    "summary": {
+      "en": "Party size chips, date and a time slot grid.",
+      "ar": "شارات لعدد الأشخاص وتاريخ وشبكة للأوقات."
+    },
+    "tags": ["restaurant", "reservation", "booking", "slots"],
+    "height": 680,
+    "bytes": 8917
+  },
+  {
+    "slug": "product-review-form",
+    "category": "forms",
+    "name": {
+      "en": "Product review form",
+      "ar": "نموذج تقييم منتج"
+    },
+    "summary": {
+      "en": "Star rating, headline, pros and cons and photo upload.",
+      "ar": "تقييم بالنجوم وعنوان ومزايا وعيوب ورفع صور."
+    },
+    "tags": ["review", "rating", "ecommerce", "ugc"],
+    "height": 720,
+    "bytes": 9503
+  },
+  {
+    "slug": "add-product-form",
+    "category": "forms",
+    "name": {
+      "en": "Add product form",
+      "ar": "نموذج إضافة منتج"
+    },
+    "summary": {
+      "en": "Catalogue entry with pricing, stock and variant rows.",
+      "ar": "إدخال منتج في الكتالوج مع السعر والمخزون وصفوف المتغيرات."
+    },
+    "tags": ["ecommerce", "admin", "product", "variants"],
+    "height": 780,
+    "bytes": 10260
+  },
+  {
+    "slug": "invoice-builder-form",
+    "category": "forms",
+    "name": {
+      "en": "Invoice builder form",
+      "ar": "نموذج إنشاء فاتورة"
+    },
+    "summary": {
+      "en": "Line items that add, remove and total as you type.",
+      "ar": "بنود تُضاف وتُحذف ويُحسب مجموعها أثناء الكتابة."
+    },
+    "tags": ["invoice", "billing", "line-items", "calculation"],
+    "height": 780,
+    "bytes": 10841
+  },
+  {
+    "slug": "expense-claim-form",
+    "category": "forms",
+    "name": {
+      "en": "Expense claim form",
+      "ar": "نموذج مطالبة مصاريف"
+    },
+    "summary": {
+      "en": "Claim entry with currency, category and receipt upload.",
+      "ar": "إدخال مطالبة مع العملة والفئة ورفع الإيصال."
+    },
+    "tags": ["expenses", "finance", "claim", "upload"],
+    "height": 700,
+    "bytes": 8325
+  },
+  {
+    "slug": "team-invite-form",
+    "category": "forms",
+    "name": {
+      "en": "Team invite form",
+      "ar": "نموذج دعوة الفريق"
+    },
+    "summary": {
+      "en": "Email chips with per-invite roles and a shareable link.",
+      "ar": "شارات بريد إلكتروني مع أدوار للدعوات ورابط قابل للمشاركة."
+    },
+    "tags": ["team", "invite", "chips", "collaboration"],
+    "height": 640,
+    "bytes": 8720
+  },
+  {
+    "slug": "organisation-settings-form",
+    "category": "forms",
+    "name": {
+      "en": "Organisation settings",
+      "ar": "نموذج إعدادات المؤسسة"
+    },
+    "summary": {
+      "en": "Company profile, logo, locale and a danger zone.",
+      "ar": "ملف الشركة والشعار والإعدادات الإقليمية ومنطقة الخطر."
+    },
+    "tags": ["settings", "organisation", "admin", "danger-zone"],
+    "height": 760,
+    "bytes": 9228
+  },
+  {
+    "slug": "webhook-endpoint-form",
+    "category": "forms",
+    "name": {
+      "en": "Webhook endpoint form",
+      "ar": "نموذج نقطة الويب هوك"
+    },
+    "summary": {
+      "en": "Endpoint URL, event subscriptions and a signing secret.",
+      "ar": "رابط نقطة النهاية واشتراكات الأحداث ومفتاح التوقيع السري."
+    },
+    "tags": ["developer", "webhooks", "api", "integration"],
+    "height": 740,
+    "bytes": 8985
+  },
+  {
+    "slug": "dns-record-form",
+    "category": "forms",
+    "name": {
+      "en": "DNS record form",
+      "ar": "نموذج سجل DNS"
+    },
+    "summary": {
+      "en": "Record type, host, value and TTL with type-aware hints.",
+      "ar": "نوع السجل والمضيف والقيمة وTTL مع تلميحات حسب النوع."
+    },
+    "tags": ["dns", "domains", "developer", "infrastructure"],
+    "height": 620,
+    "bytes": 8711
+  },
+  {
+    "slug": "filter-panel-form",
+    "category": "forms",
+    "name": {
+      "en": "Product filter panel",
+      "ar": "نموذج تصفية المنتجات"
+    },
+    "summary": {
+      "en": "Price range, categories, rating and colour swatches.",
+      "ar": "نطاق السعر والفئات والتقييم وعيّنات الألوان."
+    },
+    "tags": ["filters", "ecommerce", "sidebar", "range"],
+    "height": 720,
+    "bytes": 11724
+  },
+  {
+    "slug": "advanced-search-form",
+    "category": "forms",
+    "name": {
+      "en": "Advanced search form",
+      "ar": "نموذج بحث متقدم"
+    },
+    "summary": {
+      "en": "Field, operator and value rows joined by AND or OR.",
+      "ar": "صفوف حقل وعامل وقيمة تربطها AND أو OR."
+    },
+    "tags": ["search", "query-builder", "filters", "advanced"],
+    "height": 640,
+    "bytes": 10317
+  },
+  {
+    "slug": "magic-link-form",
+    "category": "forms",
+    "name": {
+      "en": "Magic link sign in",
+      "ar": "نموذج الدخول برابط سحري"
+    },
+    "summary": {
+      "en": "Passwordless sign-in with an email-sent confirmation state.",
+      "ar": "دخول بلا كلمة مرور مع حالة تأكيد إرسال البريد."
+    },
+    "tags": ["auth", "passwordless", "magic-link", "email"],
+    "height": 520,
+    "bytes": 8516
+  },
+  {
+    "slug": "onboarding-goals-form",
+    "category": "forms",
+    "name": {
+      "en": "Onboarding goals form",
+      "ar": "نموذج أهداف البدء"
+    },
+    "summary": {
+      "en": "Pick-several cards that personalise the first session.",
+      "ar": "بطاقات متعددة الاختيار تخصّص الجلسة الأولى."
+    },
+    "tags": ["onboarding", "cards", "multi-select", "personalisation"],
+    "height": 640,
+    "bytes": 12189
+  },
+  {
+    "slug": "change-email-form",
+    "category": "forms",
+    "name": {
+      "en": "Change email address form",
+      "ar": "نموذج تغيير البريد الإلكتروني"
+    },
+    "summary": {
+      "en": "New address, confirmation and the current password.",
+      "ar": "العنوان الجديد وتأكيده وكلمة المرور الحالية."
+    },
+    "tags": ["account", "email", "security", "settings"],
+    "height": 580,
+    "bytes": 8204
+  },
+  {
+    "slug": "delete-account-form",
+    "category": "forms",
+    "name": {
+      "en": "Delete account confirmation",
+      "ar": "نموذج تأكيد حذف الحساب"
+    },
+    "summary": {
+      "en": "Type-to-confirm deletion with a list of what goes.",
+      "ar": "حذف بالتأكيد الكتابي مع قائمة بما سيُحذف."
+    },
+    "tags": ["danger", "delete", "confirmation", "account"],
+    "height": 660,
+    "bytes": 8917
+  },
+  {
+    "slug": "card-preview-form",
+    "category": "forms",
+    "name": {
+      "en": "Card form with live preview",
+      "ar": "نموذج بطاقة مع معاينة حية"
+    },
+    "summary": {
+      "en": "A drawn card that fills in as the fields are typed.",
+      "ar": "بطاقة مرسومة تمتلئ أثناء كتابة الحقول."
+    },
+    "tags": ["payment", "card", "preview", "checkout"],
+    "height": 720,
+    "bytes": 8184
+  },
+  {
+    "slug": "bank-transfer-form",
+    "category": "forms",
+    "name": {
+      "en": "Bank transfer form",
+      "ar": "نموذج حوالة بنكية"
+    },
+    "summary": {
+      "en": "IBAN entry with grouping, bank lookup and a confirm step.",
+      "ar": "إدخال IBAN مع التجميع والتعرّف على البنك وخطوة تأكيد."
+    },
+    "tags": ["banking", "transfer", "iban", "finance"],
+    "height": 680,
+    "bytes": 8325
+  },
+  {
+    "slug": "identity-verification-form",
+    "category": "forms",
+    "name": {
+      "en": "Identity verification form",
+      "ar": "نموذج التحقق من الهوية"
+    },
+    "summary": {
+      "en": "Document type, front and back upload and a selfie step.",
+      "ar": "نوع الوثيقة ورفع الوجهين وخطوة الصورة الذاتية."
+    },
+    "tags": ["kyc", "identity", "verification", "upload"],
+    "height": 760,
+    "bytes": 11160
+  },
+  {
+    "slug": "patient-intake-form",
+    "category": "forms",
+    "name": {
+      "en": "Patient intake form",
+      "ar": "نموذج استقبال مريض"
+    },
+    "summary": {
+      "en": "Demographics, symptoms, allergies and consent in one pass.",
+      "ar": "البيانات الشخصية والأعراض والحساسية والموافقة في مرور واحد."
+    },
+    "tags": ["healthcare", "intake", "clinical", "patient"],
+    "height": 780,
+    "bytes": 8617
+  },
+  {
+    "slug": "prescription-form",
+    "category": "forms",
+    "name": {
+      "en": "Prescription form",
+      "ar": "نموذج وصفة طبية"
+    },
+    "summary": {
+      "en": "Drug, dose, frequency, duration and refills.",
+      "ar": "الدواء والجرعة والتكرار والمدة وإعادة الصرف."
+    },
+    "tags": ["healthcare", "prescription", "clinical", "pharmacy"],
+    "height": 700,
+    "bytes": 8910
+  },
+  {
+    "slug": "student-enrollment-form",
+    "category": "forms",
+    "name": {
+      "en": "Student enrolment form",
+      "ar": "نموذج تسجيل طالب"
+    },
+    "summary": {
+      "en": "Programme, term, courses and a guardian section.",
+      "ar": "البرنامج والفصل والمقررات وقسم وليّ الأمر."
+    },
+    "tags": ["education", "enrolment", "university", "courses"],
+    "height": 760,
+    "bytes": 9417
+  },
+  {
+    "slug": "course-creation-form",
+    "category": "forms",
+    "name": {
+      "en": "Course creation form",
+      "ar": "نموذج إنشاء دورة"
+    },
+    "summary": {
+      "en": "Course details with a reorderable lesson list.",
+      "ar": "تفاصيل الدورة مع قائمة دروس قابلة لإعادة الترتيب."
+    },
+    "tags": ["education", "lms", "authoring", "curriculum"],
+    "height": 760,
+    "bytes": 9753
+  },
+  {
+    "slug": "property-listing-form",
+    "category": "forms",
+    "name": {
+      "en": "Property listing form",
+      "ar": "نموذج إضافة عقار"
+    },
+    "summary": {
+      "en": "Listing details, features and photo ordering.",
+      "ar": "تفاصيل العقار والمزايا وترتيب الصور."
+    },
+    "tags": ["real-estate", "listing", "property", "photos"],
+    "height": 780,
+    "bytes": 10674
+  },
+  {
+    "slug": "vehicle-registration-form",
+    "category": "forms",
+    "name": {
+      "en": "Vehicle registration form",
+      "ar": "نموذج تسجيل مركبة"
+    },
+    "summary": {
+      "en": "Plate, VIN, ownership and insurance details.",
+      "ar": "اللوحة ورقم الهيكل VIN والملكية وبيانات التأمين."
+    },
+    "tags": ["vehicles", "registration", "government", "fleet"],
+    "height": 720,
+    "bytes": 8902
+  },
+  {
+    "slug": "shipping-label-form",
+    "category": "forms",
+    "name": {
+      "en": "Shipping label form",
+      "ar": "نموذج بوليصة شحن"
+    },
+    "summary": {
+      "en": "Parcel dimensions, weight, service and a rate estimate.",
+      "ar": "أبعاد الطرد والوزن والخدمة وتقدير السعر."
+    },
+    "tags": ["shipping", "logistics", "parcel", "rates"],
+    "height": 740,
+    "bytes": 9538
+  },
+  {
+    "slug": "tax-settings-form",
+    "category": "forms",
+    "name": {
+      "en": "Tax settings form",
+      "ar": "نموذج إعدادات الضريبة"
+    },
+    "summary": {
+      "en": "Tax registration, rates per region and price display.",
+      "ar": "التسجيل الضريبي والنسب لكل منطقة وطريقة عرض الأسعار."
+    },
+    "tags": ["tax", "settings", "ecommerce", "finance"],
+    "height": 700,
+    "bytes": 10318
+  },
+  {
+    "slug": "cookie-consent-form",
+    "category": "forms",
+    "name": {
+      "en": "Cookie preferences form",
+      "ar": "نموذج تفضيلات الكوكيز"
+    },
+    "summary": {
+      "en": "Per-category consent with a locked essential row.",
+      "ar": "موافقة لكل فئة مع صف أساسي مقفل."
+    },
+    "tags": ["privacy", "cookies", "consent", "gdpr"],
+    "height": 620,
+    "bytes": 7909
+  },
+  {
+    "slug": "accessibility-preferences-form",
+    "category": "forms",
+    "name": {
+      "en": "Accessibility preferences",
+      "ar": "نموذج تفضيلات الوصول"
+    },
+    "summary": {
+      "en": "Text size, contrast, motion and reading aids.",
+      "ar": "حجم النص والتباين والحركة ومساعدات القراءة."
+    },
+    "tags": ["accessibility", "a11y", "preferences", "settings"],
+    "height": 700,
+    "bytes": 9271
+  },
+  {
+    "slug": "theme-customiser-form",
+    "category": "forms",
+    "name": {
+      "en": "Theme customiser form",
+      "ar": "نموذج تخصيص المظهر"
+    },
+    "summary": {
+      "en": "Colour, radius and density with a live preview card.",
+      "ar": "اللون والاستدارة والكثافة مع بطاقة معاينة حيّة."
+    },
+    "tags": ["theme", "customiser", "css-variables", "preview"],
+    "height": 720,
+    "bytes": 10158
+  },
+  {
+    "slug": "file-upload-dropzone-form",
+    "category": "forms",
+    "name": {
+      "en": "File upload with progress",
+      "ar": "نموذج رفع ملفات بالتقدم"
+    },
+    "summary": {
+      "en": "Drag and drop with per-file progress bars and removal.",
+      "ar": "سحب وإفلات مع شريط تقدّم لكل ملف وخيار الإزالة."
+    },
+    "tags": ["upload", "dropzone", "progress", "files"],
+    "height": 680,
+    "bytes": 10896
+  },
+  {
+    "slug": "comment-reply-form",
+    "category": "forms",
+    "name": {
+      "en": "Comment reply form",
+      "ar": "نموذج رد على تعليق"
+    },
+    "summary": {
+      "en": "Rich text toolbar, mentions hint and a preview toggle.",
+      "ar": "شريط أدوات للنص المنسّق وتلميح للإشارات ومفتاح للمعاينة."
+    },
+    "tags": ["comments", "editor", "rich-text", "reply"],
+    "height": 620,
+    "bytes": 9618
+  },
+  {
+    "slug": "poll-creation-form",
+    "category": "forms",
+    "name": {
+      "en": "Poll creation form",
+      "ar": "نموذج إنشاء استطلاع"
+    },
+    "summary": {
+      "en": "Question, answer options and closing rules.",
+      "ar": "السؤال وخيارات الإجابة وقواعد الإغلاق."
+    },
+    "tags": ["poll", "voting", "options", "survey"],
+    "height": 700,
+    "bytes": 10482
+  },
+  {
+    "slug": "password-change-form",
+    "category": "forms",
+    "name": {
+      "en": "Change password form",
+      "ar": "نموذج تغيير كلمة المرور"
+    },
+    "summary": {
+      "en": "Current and new password with a sign-out-everywhere option.",
+      "ar": "كلمة المرور الحالية والجديدة مع خيار الخروج من كل الأجهزة."
+    },
+    "tags": ["security", "password", "sessions", "account"],
+    "height": 720,
+    "bytes": 11316
+  },
+  {
+    "slug": "revenue-overview-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Revenue overview dashboard",
+      "ar": "لوحة نظرة عامة على الإيرادات"
+    },
+    "summary": {
+      "en": "Four KPI tiles above a two-series revenue chart.",
+      "ar": "أربع بطاقات مؤشرات فوق مخطط إيرادات بسلسلتين."
+    },
+    "tags": ["dashboard", "revenue", "kpi", "chart"],
+    "height": 720,
+    "bytes": 20607
+  },
+  {
+    "slug": "kpi-stat-tiles",
+    "category": "dashboards",
+    "name": {
+      "en": "KPI stat tiles",
+      "ar": "بطاقات مؤشرات الأداء"
+    },
+    "summary": {
+      "en": "A row of four metric tiles with sparklines and deltas.",
+      "ar": "صف من أربع بطاقات مؤشرات مع مخططات مصغّرة (sparkline) ونسب التغيّر."
+    },
+    "tags": ["kpi", "tiles", "metrics", "sparkline"],
+    "height": 320,
+    "bytes": 13294
+  },
+  {
+    "slug": "sales-funnel-card",
+    "category": "dashboards",
+    "name": {
+      "en": "Sales funnel card",
+      "ar": "بطاقة قمع المبيعات"
+    },
+    "summary": {
+      "en": "Stage bars with drop-off called out between them.",
+      "ar": "أشرطة للمراحل مع إبراز نسبة التسرّب بينها."
+    },
+    "tags": ["funnel", "conversion", "sales", "stages"],
+    "height": 600,
+    "bytes": 8355
+  },
+  {
+    "slug": "traffic-sources-donut",
+    "category": "dashboards",
+    "name": {
+      "en": "Traffic sources donut",
+      "ar": "رسم مصادر الزيارات"
+    },
+    "summary": {
+      "en": "A donut with a labelled breakdown beside it.",
+      "ar": "مخطط دائري مجوّف مع تفصيل موسوم بجانبه."
+    },
+    "tags": ["donut", "traffic", "breakdown", "analytics"],
+    "height": 480,
+    "bytes": 8688
+  },
+  {
+    "slug": "cohort-retention-heatmap",
+    "category": "dashboards",
+    "name": {
+      "en": "Cohort retention heatmap",
+      "ar": "خريطة حرارية لبقاء الأفواج"
+    },
+    "summary": {
+      "en": "Monthly cohorts down, weeks since signup across.",
+      "ar": "الأفواج الشهرية عموديًّا، والأسابيع منذ التسجيل أفقيًّا."
+    },
+    "tags": ["cohort", "retention", "heatmap", "analytics"],
+    "height": 560,
+    "bytes": 20656
+  },
+  {
+    "slug": "realtime-visitors-panel",
+    "category": "dashboards",
+    "name": {
+      "en": "Realtime visitors panel",
+      "ar": "لوحة الزوار المباشرين"
+    },
+    "summary": {
+      "en": "Live count, per-minute bars and the pages being read now.",
+      "ar": "عدد مباشر، وأشرطة لكل دقيقة، والصفحات المقروءة الآن."
+    },
+    "tags": ["realtime", "analytics", "live", "visitors"],
+    "theme": "dark",
+    "height": 620,
+    "bytes": 12449
+  },
+  {
+    "slug": "server-health-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Server health dashboard",
+      "ar": "لوحة صحة الخوادم"
+    },
+    "summary": {
+      "en": "Uptime, latency, error rate and a live request chart.",
+      "ar": "وقت التشغيل وزمن الاستجابة ومعدل الأخطاء ومخطط طلبات مباشر."
+    },
+    "tags": ["monitoring", "devops", "uptime", "dark"],
+    "theme": "dark",
+    "height": 720,
+    "bytes": 21089
+  },
+  {
+    "slug": "goal-progress-rings",
+    "category": "dashboards",
+    "name": {
+      "en": "Goal progress rings",
+      "ar": "حلقات تقدم الأهداف"
+    },
+    "summary": {
+      "en": "Three rings with the figure behind each percentage.",
+      "ar": "ثلاث حلقات مع الأرقام الكامنة وراء كل نسبة."
+    },
+    "tags": ["goals", "progress", "rings", "targets"],
+    "height": 420,
+    "bytes": 8715
+  },
+  {
+    "slug": "revenue-target-columns",
+    "category": "dashboards",
+    "name": {
+      "en": "Actual against target columns",
+      "ar": "أعمدة الفعلي مقابل المستهدف"
+    },
+    "summary": {
+      "en": "Paired columns per month with a variance row underneath.",
+      "ar": "أعمدة مزدوجة لكل شهر مع صف للفارق أسفلها."
+    },
+    "tags": ["columns", "targets", "variance", "finance"],
+    "height": 560,
+    "bytes": 11302
+  },
+  {
+    "slug": "activity-feed-panel",
+    "category": "dashboards",
+    "name": {
+      "en": "Activity feed panel",
+      "ar": "لوحة سجل النشاط"
+    },
+    "summary": {
+      "en": "Timeline of workspace events with day separators.",
+      "ar": "خط زمني لأحداث مساحة العمل مع فواصل للأيام."
+    },
+    "tags": ["activity", "feed", "timeline", "events"],
+    "height": 620,
+    "bytes": 11681
+  },
+  {
+    "slug": "top-products-panel",
+    "category": "dashboards",
+    "name": {
+      "en": "Top products panel",
+      "ar": "لوحة أفضل المنتجات"
+    },
+    "summary": {
+      "en": "Ranked list with share meters and revenue.",
+      "ar": "قائمة مرتّبة مع مقاييس الحصة والإيرادات."
+    },
+    "tags": ["ranking", "products", "revenue", "list"],
+    "height": 520,
+    "bytes": 9355
+  },
+  {
+    "slug": "conversion-rate-card",
+    "category": "dashboards",
+    "name": {
+      "en": "Conversion rate card",
+      "ar": "بطاقة معدل التحويل"
+    },
+    "summary": {
+      "en": "One hero number with its trend and a device split.",
+      "ar": "رقم رئيسي واحد مع اتجاهه وتوزيعه حسب الجهاز."
+    },
+    "tags": ["conversion", "hero-number", "metric", "devices"],
+    "height": 460,
+    "bytes": 8446
+  },
+  {
+    "slug": "churn-analysis-card",
+    "category": "dashboards",
+    "name": {
+      "en": "Churn analysis card",
+      "ar": "بطاقة تحليل التسرب"
+    },
+    "summary": {
+      "en": "Churn trend with the stated reasons underneath.",
+      "ar": "اتجاه التسرب مع أسبابه المعلنة أسفله."
+    },
+    "tags": ["churn", "retention", "saas", "reasons"],
+    "height": 620,
+    "bytes": 15202
+  },
+  {
+    "slug": "subscription-metrics-grid",
+    "category": "dashboards",
+    "name": {
+      "en": "Subscription metrics grid",
+      "ar": "شبكة مؤشرات الاشتراكات"
+    },
+    "summary": {
+      "en": "MRR, ARR, expansion and net revenue retention.",
+      "ar": "MRR وARR والتوسّع وصافي الاحتفاظ بالإيرادات."
+    },
+    "tags": ["saas", "mrr", "metrics", "subscriptions"],
+    "height": 700,
+    "bytes": 17166
+  },
+  {
+    "slug": "support-sla-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Support SLA dashboard",
+      "ar": "لوحة مستوى خدمة الدعم"
+    },
+    "summary": {
+      "en": "Response times, backlog and satisfaction in one view.",
+      "ar": "أزمنة الاستجابة والتذاكر المتراكمة والرضا في عرض واحد."
+    },
+    "tags": ["support", "sla", "helpdesk", "metrics"],
+    "height": 720,
+    "bytes": 22083
+  },
+  {
+    "slug": "social-media-stats",
+    "category": "dashboards",
+    "name": {
+      "en": "Social media stats",
+      "ar": "لوحة إحصاءات التواصل"
+    },
+    "summary": {
+      "en": "Per-network followers, reach and engagement.",
+      "ar": "المتابعون والوصول والتفاعل لكل شبكة."
+    },
+    "tags": ["social", "marketing", "engagement", "networks"],
+    "height": 640,
+    "bytes": 11331
+  },
+  {
+    "slug": "ecommerce-orders-overview",
+    "category": "dashboards",
+    "name": {
+      "en": "Orders overview dashboard",
+      "ar": "لوحة نظرة عامة على الطلبات"
+    },
+    "summary": {
+      "en": "Order volume, fulfilment states and the day pattern.",
+      "ar": "حجم الطلبات وحالات التنفيذ ونمط اليوم."
+    },
+    "tags": ["ecommerce", "orders", "fulfilment", "operations"],
+    "height": 720,
+    "bytes": 17656
+  },
+  {
+    "slug": "cashflow-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Cash flow dashboard",
+      "ar": "لوحة التدفق النقدي"
+    },
+    "summary": {
+      "en": "Money in and out with the runway stated plainly.",
+      "ar": "الأموال الداخلة والخارجة مع مدة الاستمرار بوضوح."
+    },
+    "tags": ["finance", "cashflow", "runway", "accounting"],
+    "height": 720,
+    "bytes": 13856
+  },
+  {
+    "slug": "marketing-campaign-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Campaign performance dashboard",
+      "ar": "لوحة أداء الحملات"
+    },
+    "summary": {
+      "en": "Spend, return and cost per acquisition per channel.",
+      "ar": "الإنفاق والعائد وتكلفة الاكتساب لكل قناة."
+    },
+    "tags": ["marketing", "campaigns", "roas", "spend"],
+    "height": 720,
+    "bytes": 20467
+  },
+  {
+    "slug": "seo-performance-panel",
+    "category": "dashboards",
+    "name": {
+      "en": "SEO performance panel",
+      "ar": "لوحة أداء السيو"
+    },
+    "summary": {
+      "en": "Impressions, clicks, CTR and average position.",
+      "ar": "مرات الظهور والنقرات ونسبة النقر ومتوسط الترتيب."
+    },
+    "tags": ["seo", "search", "traffic", "rankings"],
+    "height": 740,
+    "bytes": 22038
+  },
+  {
+    "slug": "app-usage-analytics",
+    "category": "dashboards",
+    "name": {
+      "en": "App usage analytics",
+      "ar": "لوحة تحليلات استخدام التطبيق"
+    },
+    "summary": {
+      "en": "Active users, session length and feature adoption.",
+      "ar": "المستخدمون النشطون وطول الجلسة واعتماد الميزات."
+    },
+    "tags": ["product", "analytics", "usage", "adoption"],
+    "height": 740,
+    "bytes": 21227
+  },
+  {
+    "slug": "device-breakdown-panel",
+    "category": "dashboards",
+    "name": {
+      "en": "Device and browser breakdown",
+      "ar": "لوحة توزع الأجهزة والمتصفحات"
+    },
+    "summary": {
+      "en": "Device split, browsers and screen widths.",
+      "ar": "توزيع الأجهزة والمتصفحات وعروض الشاشات."
+    },
+    "tags": ["devices", "browsers", "breakpoints", "analytics"],
+    "height": 700,
+    "bytes": 15173
+  },
+  {
+    "slug": "regional-sales-panel",
+    "category": "dashboards",
+    "name": {
+      "en": "Regional sales panel",
+      "ar": "لوحة المبيعات حسب المنطقة"
+    },
+    "summary": {
+      "en": "Country rows with share meters and growth.",
+      "ar": "صفوف للدول مع مقاييس الحصة والنمو."
+    },
+    "tags": ["sales", "regions", "geography", "ranking"],
+    "height": 680,
+    "bytes": 11229
+  },
+  {
+    "slug": "weather-forecast-card",
+    "category": "dashboards",
+    "name": {
+      "en": "Weather forecast card",
+      "ar": "بطاقة توقعات الطقس"
+    },
+    "summary": {
+      "en": "Current conditions with an hourly temperature curve.",
+      "ar": "الأحوال الحالية مع منحنى درجات الحرارة بالساعة."
+    },
+    "tags": ["weather", "forecast", "widget", "card"],
+    "theme": "dark",
+    "height": 700,
+    "bytes": 15879
+  },
+  {
+    "slug": "fitness-activity-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Fitness activity dashboard",
+      "ar": "لوحة النشاط الرياضي"
+    },
+    "summary": {
+      "en": "Move, exercise and stand rings with a weekly bar chart.",
+      "ar": "حلقات الحركة والتمرين والوقوف مع مخطط أسبوعي بالأشرطة."
+    },
+    "tags": ["fitness", "health", "rings", "activity"],
+    "theme": "dark",
+    "height": 680,
+    "bytes": 12501
+  },
+  {
+    "slug": "project-status-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Project status dashboard",
+      "ar": "لوحة حالة المشاريع"
+    },
+    "summary": {
+      "en": "Project cards with progress, risk and next milestone.",
+      "ar": "بطاقات مشاريع مع التقدم والمخاطر والمعلم التالي."
+    },
+    "tags": ["projects", "status", "portfolio", "milestones"],
+    "height": 700,
+    "bytes": 16383
+  },
+  {
+    "slug": "team-workload-panel",
+    "category": "dashboards",
+    "name": {
+      "en": "Team workload panel",
+      "ar": "لوحة أعباء الفريق"
+    },
+    "summary": {
+      "en": "Capacity per person with overallocation flagged.",
+      "ar": "السعة لكل شخص مع إبراز التحميل الزائد."
+    },
+    "tags": ["team", "capacity", "workload", "planning"],
+    "height": 640,
+    "bytes": 9609
+  },
+  {
+    "slug": "inventory-health-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Inventory health dashboard",
+      "ar": "لوحة صحة المخزون"
+    },
+    "summary": {
+      "en": "Stock value, cover days and items needing a reorder.",
+      "ar": "قيمة المخزون وأيام التغطية والأصناف التي تحتاج إعادة طلب."
+    },
+    "tags": ["inventory", "stock", "supply-chain", "reorder"],
+    "height": 720,
+    "bytes": 19136
+  },
+  {
+    "slug": "delivery-operations-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Delivery operations dashboard",
+      "ar": "لوحة عمليات التوصيل"
+    },
+    "summary": {
+      "en": "On-time rate, active routes and driver performance.",
+      "ar": "نسبة التسليم في الموعد والمسارات النشطة وأداء السائقين."
+    },
+    "tags": ["logistics", "delivery", "routes", "operations"],
+    "height": 740,
+    "bytes": 19397
+  },
+  {
+    "slug": "restaurant-sales-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Restaurant sales dashboard",
+      "ar": "لوحة مبيعات المطعم"
+    },
+    "summary": {
+      "en": "Covers, average spend and sales by service.",
+      "ar": "عدد الروّاد ومتوسط الإنفاق والمبيعات حسب الوجبة."
+    },
+    "tags": ["restaurant", "hospitality", "sales", "covers"],
+    "height": 740,
+    "bytes": 21515
+  },
+  {
+    "slug": "hotel-occupancy-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Hotel occupancy dashboard",
+      "ar": "لوحة إشغال الفندق"
+    },
+    "summary": {
+      "en": "Occupancy, average rate and revenue per room.",
+      "ar": "نسبة الإشغال ومتوسط السعر والإيراد لكل غرفة."
+    },
+    "tags": ["hotel", "occupancy", "revpar", "hospitality"],
+    "height": 740,
+    "bytes": 20660
+  },
+  {
+    "slug": "hospital-ward-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Hospital ward dashboard",
+      "ar": "لوحة حالة الأجنحة"
+    },
+    "summary": {
+      "en": "Bed occupancy, admissions and staffing per ward.",
+      "ar": "إشغال الأسرّة والإدخالات والطاقم لكل جناح."
+    },
+    "tags": ["healthcare", "hospital", "beds", "operations"],
+    "height": 720,
+    "bytes": 14350
+  },
+  {
+    "slug": "school-performance-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "School performance dashboard",
+      "ar": "لوحة أداء المدرسة"
+    },
+    "summary": {
+      "en": "Attendance, grade distribution and subject averages.",
+      "ar": "الحضور وتوزيع الدرجات ومتوسطات المواد."
+    },
+    "tags": ["education", "school", "grades", "attendance"],
+    "height": 740,
+    "bytes": 18651
+  },
+  {
+    "slug": "energy-usage-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Energy usage dashboard",
+      "ar": "لوحة استهلاك الطاقة"
+    },
+    "summary": {
+      "en": "Consumption, cost and generation against the grid.",
+      "ar": "الاستهلاك والتكلفة والتوليد مقابل الشبكة."
+    },
+    "tags": ["energy", "solar", "consumption", "utilities"],
+    "theme": "dark",
+    "height": 720,
+    "bytes": 18553
+  },
+  {
+    "slug": "crypto-portfolio-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Crypto portfolio dashboard",
+      "ar": "لوحة محفظة العملات الرقمية"
+    },
+    "summary": {
+      "en": "Holdings, allocation and unrealised profit.",
+      "ar": "الأصول والتوزيع والربح غير المحقق."
+    },
+    "tags": ["crypto", "portfolio", "investing", "dark"],
+    "theme": "dark",
+    "height": 760,
+    "bytes": 23196
+  },
+  {
+    "slug": "warehouse-throughput-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Warehouse throughput dashboard",
+      "ar": "لوحة إنتاجية المستودع"
+    },
+    "summary": {
+      "en": "Picks per hour, accuracy and dock activity.",
+      "ar": "عمليات الالتقاط في الساعة والدقة ونشاط الأرصفة."
+    },
+    "tags": ["warehouse", "throughput", "operations", "shifts"],
+    "height": 720,
+    "bytes": 19063
+  },
+  {
+    "slug": "social-engagement-heatmap",
+    "category": "dashboards",
+    "name": {
+      "en": "Posting time heatmap",
+      "ar": "خريطة أوقات النشر"
+    },
+    "summary": {
+      "en": "Engagement by weekday and hour on one hue.",
+      "ar": "التفاعل حسب يوم الأسبوع والساعة بتدرّج لون واحد."
+    },
+    "tags": ["social", "heatmap", "timing", "engagement"],
+    "height": 560,
+    "bytes": 28054
+  },
+  {
+    "slug": "budget-actual-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Budget against actual dashboard",
+      "ar": "لوحة الميزانية مقابل الفعلي"
+    },
+    "summary": {
+      "en": "Departmental spend with variance and burn rate.",
+      "ar": "إنفاق الأقسام مع الفارق ومعدل الصرف."
+    },
+    "tags": ["finance", "budget", "variance", "burn"],
+    "height": 740,
+    "bytes": 19102
+  },
+  {
+    "slug": "invoice-aging-panel",
+    "category": "dashboards",
+    "name": {
+      "en": "Invoice ageing panel",
+      "ar": "لوحة أعمار الفواتير"
+    },
+    "summary": {
+      "en": "Receivables bucketed by how overdue they are.",
+      "ar": "المستحقات مقسّمة حسب مدة تأخرها."
+    },
+    "tags": ["finance", "receivables", "ageing", "invoices"],
+    "height": 680,
+    "bytes": 17424
+  },
+  {
+    "slug": "customer-value-card",
+    "category": "dashboards",
+    "name": {
+      "en": "Customer lifetime value card",
+      "ar": "بطاقة قيمة العميل"
+    },
+    "summary": {
+      "en": "Lifetime value against acquisition cost, with payback.",
+      "ar": "القيمة الدائمة للعميل مقابل تكلفة الاكتساب، مع فترة الاسترداد."
+    },
+    "tags": ["ltv", "cac", "unit-economics", "saas"],
+    "height": 620,
+    "bytes": 9851
+  },
+  {
+    "slug": "nps-score-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "NPS dashboard",
+      "ar": "لوحة مؤشر الترشيح"
+    },
+    "summary": {
+      "en": "Score, band split and the trend over four quarters.",
+      "ar": "النتيجة وتوزيع الفئات والاتجاه عبر أربعة أرباع."
+    },
+    "tags": ["nps", "survey", "satisfaction", "research"],
+    "height": 640,
+    "bytes": 9925
+  },
+  {
+    "slug": "uptime-status-page",
+    "category": "dashboards",
+    "name": {
+      "en": "Service status page",
+      "ar": "صفحة حالة الخدمات"
+    },
+    "summary": {
+      "en": "Per-service uptime bars for the last 90 days.",
+      "ar": "أشرطة وقت التشغيل لكل خدمة خلال آخر 90 يومًا."
+    },
+    "tags": ["status", "uptime", "incidents", "public"],
+    "height": 740,
+    "bytes": 12067
+  },
+  {
+    "slug": "api-usage-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "API usage dashboard",
+      "ar": "لوحة استخدام الواجهة البرمجية"
+    },
+    "summary": {
+      "en": "Calls, error rate and quota per key.",
+      "ar": "الاستدعاءات ومعدل الأخطاء والحصة لكل مفتاح."
+    },
+    "tags": ["api", "developer", "quota", "usage"],
+    "height": 740,
+    "bytes": 22918
+  },
+  {
+    "slug": "error-tracking-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Error tracking dashboard",
+      "ar": "لوحة تتبع الأخطاء"
+    },
+    "summary": {
+      "en": "Exception volume, affected users and the top issues.",
+      "ar": "حجم الاستثناءات والمستخدمون المتأثرون وأبرز المشكلات."
+    },
+    "tags": ["errors", "monitoring", "exceptions", "devops"],
+    "theme": "dark",
+    "height": 740,
+    "bytes": 16925
+  },
+  {
+    "slug": "ci-pipeline-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "CI pipeline dashboard",
+      "ar": "لوحة خط التكامل المستمر"
+    },
+    "summary": {
+      "en": "Build outcomes, duration and the current run.",
+      "ar": "نتائج البناء ومدته والتشغيل الحالي."
+    },
+    "tags": ["ci", "builds", "devops", "pipeline"],
+    "theme": "dark",
+    "height": 720,
+    "bytes": 16321
+  },
+  {
+    "slug": "release-health-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Release health dashboard",
+      "ar": "لوحة صحة الإصدار"
+    },
+    "summary": {
+      "en": "Adoption, crash-free rate and rollout progress.",
+      "ar": "نسبة الاعتماد ومعدل الخلو من الأعطال وتقدّم الطرح."
+    },
+    "tags": ["release", "rollout", "mobile", "quality"],
+    "height": 720,
+    "bytes": 11665
+  },
+  {
+    "slug": "content-performance-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Content performance dashboard",
+      "ar": "لوحة أداء المحتوى"
+    },
+    "summary": {
+      "en": "Article views, read time and conversion per post.",
+      "ar": "مشاهدات المقالات ووقت القراءة والتحويل لكل منشور."
+    },
+    "tags": ["content", "blog", "engagement", "marketing"],
+    "height": 740,
+    "bytes": 15578
+  },
+  {
+    "slug": "video-analytics-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Video analytics dashboard",
+      "ar": "لوحة تحليلات الفيديو"
+    },
+    "summary": {
+      "en": "Views, watch time and an audience retention curve.",
+      "ar": "المشاهدات ووقت المشاهدة ومنحنى احتفاظ الجمهور."
+    },
+    "tags": ["video", "retention", "youtube", "media"],
+    "theme": "dark",
+    "height": 740,
+    "bytes": 17980
+  },
+  {
+    "slug": "podcast-stats-card",
+    "category": "dashboards",
+    "name": {
+      "en": "Podcast statistics card",
+      "ar": "بطاقة إحصاءات البودكاست"
+    },
+    "summary": {
+      "en": "Downloads per episode with platform split.",
+      "ar": "التنزيلات لكل حلقة مع توزيعها حسب المنصة."
+    },
+    "tags": ["podcast", "audio", "downloads", "media"],
+    "height": 700,
+    "bytes": 15736
+  },
+  {
+    "slug": "newsletter-metrics-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Newsletter metrics dashboard",
+      "ar": "لوحة مؤشرات النشرة البريدية"
+    },
+    "summary": {
+      "en": "List growth, open rate and the unsubscribe cost.",
+      "ar": "نمو القائمة ومعدل الفتح وتكلفة إلغاء الاشتراك."
+    },
+    "tags": ["newsletter", "email", "growth", "marketing"],
+    "height": 740,
+    "bytes": 21115
+  },
+  {
+    "slug": "referral-program-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Referral programme dashboard",
+      "ar": "لوحة برنامج الإحالة"
+    },
+    "summary": {
+      "en": "Invites, conversions and reward liability.",
+      "ar": "الدعوات والتحويلات والتزامات المكافآت."
+    },
+    "tags": ["referral", "growth", "rewards", "programme"],
+    "height": 740,
+    "bytes": 16247
+  },
+  {
+    "slug": "loyalty-points-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Loyalty programme dashboard",
+      "ar": "لوحة برنامج الولاء"
+    },
+    "summary": {
+      "en": "Members by tier, points issued and redemption rate.",
+      "ar": "الأعضاء حسب المستوى والنقاط الممنوحة ومعدل الاستبدال."
+    },
+    "tags": ["loyalty", "rewards", "tiers", "retail"],
+    "height": 720,
+    "bytes": 17762
+  },
+  {
+    "slug": "donation-campaign-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Donation campaign dashboard",
+      "ar": "لوحة حملة التبرعات"
+    },
+    "summary": {
+      "en": "Raised against target with donor mix and recent gifts.",
+      "ar": "المبلغ المجموع مقابل الهدف مع مزيج المتبرعين وأحدث التبرعات."
+    },
+    "tags": ["nonprofit", "donations", "campaign", "fundraising"],
+    "height": 740,
+    "bytes": 14854
+  },
+  {
+    "slug": "ticket-sales-dashboard",
+    "category": "dashboards",
+    "name": {
+      "en": "Event ticket sales dashboard",
+      "ar": "لوحة مبيعات تذاكر الفعالية"
+    },
+    "summary": {
+      "en": "Sales pace against capacity with ticket mix.",
+      "ar": "وتيرة المبيعات مقابل السعة مع مزيج التذاكر."
+    },
+    "tags": ["events", "tickets", "sales", "pace"],
+    "height": 740,
+    "bytes": 16144
+  },
+  {
+    "slug": "button-set",
+    "category": "ui-elements",
+    "name": {
+      "en": "Button set",
+      "ar": "مجموعة الأزرار"
+    },
+    "summary": {
+      "en": "Every variant, size and state on one sheet.",
+      "ar": "كل الأنواع والأحجام والحالات في لوحة واحدة."
+    },
+    "tags": ["buttons", "variants", "states", "specimen"],
+    "height": 640,
+    "bytes": 9524
+  },
+  {
+    "slug": "modal-dialog",
+    "category": "ui-elements",
+    "name": {
+      "en": "Modal dialog",
+      "ar": "نافذة منبثقة"
+    },
+    "summary": {
+      "en": "A real dialog element with backdrop, focus trap and Escape.",
+      "ar": "عنصر dialog حقيقي مع خلفية معتمة وحصر للتركيز والإغلاق بـ Esc."
+    },
+    "tags": ["modal", "dialog", "native", "overlay"],
+    "height": 520,
+    "bytes": 7604
+  },
+  {
+    "slug": "alert-banners",
+    "category": "ui-elements",
+    "name": {
+      "en": "Alert banners",
+      "ar": "شرائط التنبيه"
+    },
+    "summary": {
+      "en": "Four severities, each with an icon and a title.",
+      "ar": "أربع درجات خطورة، لكل منها أيقونة وعنوان."
+    },
+    "tags": ["alerts", "banners", "status", "accessibility"],
+    "height": 620,
+    "bytes": 8537
+  },
+  {
+    "slug": "toast-notifications",
+    "category": "ui-elements",
+    "name": {
+      "en": "Toast notifications",
+      "ar": "إشعارات منبثقة"
+    },
+    "summary": {
+      "en": "Stacked toasts with an undo action and auto-dismiss.",
+      "ar": "إشعارات متراكبة مع إجراء تراجع وإخفاء تلقائي."
+    },
+    "tags": ["toast", "notifications", "undo", "feedback"],
+    "height": 560,
+    "bytes": 8225
+  },
+  {
+    "slug": "tabs-underline",
+    "category": "ui-elements",
+    "name": {
+      "en": "Tabs",
+      "ar": "تبويبات"
+    },
+    "summary": {
+      "en": "Underline tabs with arrow-key navigation.",
+      "ar": "تبويبات بخط سفلي مع تنقل بمفاتيح الأسهم."
+    },
+    "tags": ["tabs", "navigation", "aria", "keyboard"],
+    "height": 520,
+    "bytes": 9348
+  },
+  {
+    "slug": "accordion-faq",
+    "category": "ui-elements",
+    "name": {
+      "en": "Accordion",
+      "ar": "قائمة قابلة للطي"
+    },
+    "summary": {
+      "en": "Disclosure rows built on details and summary.",
+      "ar": "صفوف قابلة للطي مبنية على details وsummary."
+    },
+    "tags": ["accordion", "faq", "details", "disclosure"],
+    "height": 600,
+    "bytes": 11103
+  },
+  {
+    "slug": "dropdown-menu",
+    "category": "ui-elements",
+    "name": {
+      "en": "Dropdown menu",
+      "ar": "قائمة منسدلة"
+    },
+    "summary": {
+      "en": "Action menu with sections, shortcuts and a danger item.",
+      "ar": "قائمة إجراءات بأقسام واختصارات وعنصر للإجراء الخطر."
+    },
+    "tags": ["dropdown", "menu", "actions", "shortcuts"],
+    "height": 540,
+    "bytes": 9981
+  },
+  {
+    "slug": "breadcrumbs-nav",
+    "category": "ui-elements",
+    "name": {
+      "en": "Breadcrumbs",
+      "ar": "مسار التنقل"
+    },
+    "summary": {
+      "en": "Path navigation that collapses in the middle when long.",
+      "ar": "مسار تنقل ينطوي من المنتصف حين يطول."
+    },
+    "tags": ["breadcrumbs", "navigation", "path", "overflow"],
+    "height": 480,
+    "bytes": 9033
+  },
+  {
+    "slug": "pagination-controls",
+    "category": "ui-elements",
+    "name": {
+      "en": "Pagination",
+      "ar": "ترقيم الصفحات"
+    },
+    "summary": {
+      "en": "Numbered pages with ellipsis, plus two lighter variants.",
+      "ar": "صفحات مرقَّمة مع علامات حذف، ونوعان أخف."
+    },
+    "tags": ["pagination", "navigation", "lists", "variants"],
+    "height": 520,
+    "bytes": 9646
+  },
+  {
+    "slug": "badges-and-chips",
+    "category": "ui-elements",
+    "name": {
+      "en": "Badges and chips",
+      "ar": "الشارات والوسوم"
+    },
+    "summary": {
+      "en": "Status pills, counters, removable chips and dot markers.",
+      "ar": "شارات حالة وعدّادات وشارات قابلة للإزالة ونقاط تنبيه."
+    },
+    "tags": ["badges", "chips", "labels", "status"],
+    "height": 560,
+    "bytes": 11027
+  },
+  {
+    "slug": "avatar-variants",
+    "category": "ui-elements",
+    "name": {
+      "en": "Avatars",
+      "ar": "الصور الرمزية"
+    },
+    "summary": {
+      "en": "Initials, sizes, status dots and overflow stacks.",
+      "ar": "أحرف أولى وأحجام ونقاط حالة ومجموعات متراكبة."
+    },
+    "tags": ["avatar", "initials", "presence", "stack"],
+    "height": 540,
+    "bytes": 12059
+  },
+  {
+    "slug": "toggle-switches",
+    "category": "ui-elements",
+    "name": {
+      "en": "Toggles and checkboxes",
+      "ar": "المفاتيح ومربعات الاختيار"
+    },
+    "summary": {
+      "en": "Switches, checkboxes and radios in every state.",
+      "ar": "مفاتيح تبديل ومربعات اختيار وأزرار اختيار بكل حالاتها."
+    },
+    "tags": ["toggle", "switch", "checkbox", "radio"],
+    "height": 640,
+    "bytes": 8426
+  },
+  {
+    "slug": "range-slider",
+    "category": "ui-elements",
+    "name": {
+      "en": "Range sliders",
+      "ar": "شرائح التمرير"
+    },
+    "summary": {
+      "en": "Single, stepped and dual-handle price ranges.",
+      "ar": "شرائح مفردة ومتدرجة ونطاقات أسعار بمقبضين."
+    },
+    "tags": ["slider", "range", "input", "filters"],
+    "height": 600,
+    "bytes": 8059
+  },
+  {
+    "slug": "progress-stepper",
+    "category": "ui-elements",
+    "name": {
+      "en": "Progress stepper",
+      "ar": "مؤشر الخطوات"
+    },
+    "summary": {
+      "en": "Horizontal and vertical steppers with a failed state.",
+      "ar": "مؤشرات خطوات أفقية وعمودية مع حالة الفشل."
+    },
+    "tags": ["stepper", "progress", "wizard", "states"],
+    "height": 640,
+    "bytes": 10008
+  },
+  {
+    "slug": "empty-states",
+    "category": "ui-elements",
+    "name": {
+      "en": "Empty states",
+      "ar": "حالات الفراغ"
+    },
+    "summary": {
+      "en": "Nothing yet, no results and something went wrong.",
+      "ar": "لا شيء بعد، ولا نتائج، وحدث خطأ ما."
+    },
+    "tags": ["empty-state", "ux", "error", "onboarding"],
+    "height": 700,
+    "bytes": 8761
+  },
+  {
+    "slug": "loading-skeletons",
+    "category": "ui-elements",
+    "name": {
+      "en": "Loading skeletons",
+      "ar": "هياكل التحميل"
+    },
+    "summary": {
+      "en": "Shimmer placeholders shaped like the content they replace.",
+      "ar": "عناصر نائبة لامعة بشكل المحتوى الذي تحل محله."
+    },
+    "tags": ["skeleton", "loading", "placeholder", "shimmer"],
+    "height": 640,
+    "bytes": 8405
+  },
+  {
+    "slug": "tooltip-popover",
+    "category": "ui-elements",
+    "name": {
+      "en": "Tooltips and popovers",
+      "ar": "التلميحات والنوافذ الصغيرة"
+    },
+    "summary": {
+      "en": "Hover tooltips on four sides plus a click popover.",
+      "ar": "تلميحات عند التمرير فوقها على أربعة جوانب، ونافذة صغيرة عند النقر."
+    },
+    "tags": ["tooltip", "popover", "hover", "accessibility"],
+    "height": 560,
+    "bytes": 10357
+  },
+  {
+    "slug": "segmented-control",
+    "category": "ui-elements",
+    "name": {
+      "en": "Segmented control",
+      "ar": "مبدل الخيارات"
+    },
+    "summary": {
+      "en": "Radio-backed segments with an icon-only variant.",
+      "ar": "مقاطع مبنية على أزرار الاختيار مع نوع بالأيقونات فقط."
+    },
+    "tags": ["segmented", "toggle-group", "radio", "switcher"],
+    "height": 520,
+    "bytes": 10292
+  },
+  {
+    "slug": "responsive-navbar",
+    "category": "ui-elements",
+    "name": {
+      "en": "Responsive navbar",
+      "ar": "شريط تنقل متجاوب"
+    },
+    "summary": {
+      "en": "Desktop bar that becomes a burger menu on a phone.",
+      "ar": "شريط لسطح المكتب يتحول إلى قائمة همبرغر على الهاتف."
+    },
+    "tags": ["navbar", "navigation", "responsive", "header"],
+    "height": 480,
+    "bytes": 8104
+  },
+  {
+    "slug": "sidebar-navigation",
+    "category": "ui-elements",
+    "name": {
+      "en": "Sidebar navigation",
+      "ar": "قائمة جانبية"
+    },
+    "summary": {
+      "en": "Sectioned sidebar with counts, active state and a footer.",
+      "ar": "شريط جانبي بأقسام وعدّادات وحالة نشطة وتذييل."
+    },
+    "tags": ["sidebar", "navigation", "admin", "layout"],
+    "height": 640,
+    "bytes": 10460
+  },
+  {
+    "slug": "command-palette",
+    "category": "ui-elements",
+    "name": {
+      "en": "Command palette",
+      "ar": "لوحة الأوامر"
+    },
+    "summary": {
+      "en": "Fuzzy search over actions with keyboard navigation.",
+      "ar": "بحث تقريبي في الإجراءات مع تنقل بلوحة المفاتيح."
+    },
+    "tags": ["command-palette", "search", "keyboard", "shortcuts"],
+    "height": 620,
+    "bytes": 11828
+  },
+  {
+    "slug": "search-autocomplete",
+    "category": "ui-elements",
+    "name": {
+      "en": "Search with suggestions",
+      "ar": "بحث مع اقتراحات"
+    },
+    "summary": {
+      "en": "Typeahead with recent searches and highlighted matches.",
+      "ar": "إكمال تلقائي مع عمليات البحث الأخيرة وتمييز التطابقات."
+    },
+    "tags": ["search", "autocomplete", "typeahead", "suggestions"],
+    "height": 580,
+    "bytes": 10617
+  },
+  {
+    "slug": "date-picker-calendar",
+    "category": "ui-elements",
+    "name": {
+      "en": "Date picker calendar",
+      "ar": "منتقي التاريخ"
+    },
+    "summary": {
+      "en": "Month grid with today, selection and disabled days.",
+      "ar": "شبكة شهرية تُظهر اليوم والتحديد والأيام المعطَّلة."
+    },
+    "tags": ["calendar", "date-picker", "dates", "input"],
+    "height": 620,
+    "bytes": 10175
+  },
+  {
+    "slug": "pricing-cards",
+    "category": "ui-elements",
+    "name": {
+      "en": "Pricing cards",
+      "ar": "بطاقات الأسعار"
+    },
+    "summary": {
+      "en": "Three tiers with the recommended one raised.",
+      "ar": "ثلاث باقات مع إبراز الباقة الموصى بها."
+    },
+    "tags": ["pricing", "cards", "plans", "marketing"],
+    "height": 700,
+    "bytes": 10814
+  },
+  {
+    "slug": "testimonial-cards",
+    "category": "ui-elements",
+    "name": {
+      "en": "Testimonial cards",
+      "ar": "بطاقات آراء العملاء"
+    },
+    "summary": {
+      "en": "Quotes with author, role and a rating.",
+      "ar": "اقتباسات مع الكاتب ومنصبه وتقييم."
+    },
+    "tags": ["testimonial", "quotes", "social-proof", "marketing"],
+    "height": 640,
+    "bytes": 9437
+  },
+  {
+    "slug": "product-card-grid",
+    "category": "ui-elements",
+    "name": {
+      "en": "Product cards",
+      "ar": "بطاقات المنتجات"
+    },
+    "summary": {
+      "en": "Shop cards with price, rating, badge and quick add.",
+      "ar": "بطاقات متجر بالسعر والتقييم وشارة وإضافة سريعة."
+    },
+    "tags": ["ecommerce", "product", "cards", "shop"],
+    "height": 700,
+    "bytes": 15590
+  },
+  {
+    "slug": "profile-card",
+    "category": "ui-elements",
+    "name": {
+      "en": "Profile card",
+      "ar": "بطاقة الملف الشخصي"
+    },
+    "summary": {
+      "en": "Cover, avatar, stats and follow button.",
+      "ar": "غلاف وصورة رمزية وإحصاءات وزر متابعة."
+    },
+    "tags": ["profile", "card", "social", "user"],
+    "height": 560,
+    "bytes": 8399
+  },
+  {
+    "slug": "notification-list",
+    "category": "ui-elements",
+    "name": {
+      "en": "Notification list",
+      "ar": "قائمة الإشعارات"
+    },
+    "summary": {
+      "en": "Unread markers, grouping and a mark-all action.",
+      "ar": "علامات غير المقروء وتجميع وإجراء لتعليم الكل."
+    },
+    "tags": ["notifications", "list", "unread", "panel"],
+    "height": 640,
+    "bytes": 9415
+  },
+  {
+    "slug": "vertical-timeline",
+    "category": "ui-elements",
+    "name": {
+      "en": "Vertical timeline",
+      "ar": "خط زمني عمودي"
+    },
+    "summary": {
+      "en": "Dated events on a line with type markers.",
+      "ar": "أحداث مؤرخة على خط مع علامات للنوع."
+    },
+    "tags": ["timeline", "history", "events", "vertical"],
+    "height": 680,
+    "bytes": 9035
+  },
+  {
+    "slug": "kanban-card",
+    "category": "ui-elements",
+    "name": {
+      "en": "Kanban card",
+      "ar": "بطاقة كانبان"
+    },
+    "summary": {
+      "en": "Board cards with labels, assignee and subtask progress.",
+      "ar": "بطاقات لوحة مهام بتسميات ومسؤول وتقدم المهام الفرعية."
+    },
+    "tags": ["kanban", "board", "cards", "tasks"],
+    "height": 640,
+    "bytes": 14991
+  },
+  {
+    "slug": "interactive-rating",
+    "category": "ui-elements",
+    "name": {
+      "en": "Interactive rating",
+      "ar": "تقييم تفاعلي"
+    },
+    "summary": {
+      "en": "Stars, hearts and a thumbs pair, all keyboard usable.",
+      "ar": "نجوم وقلوب وزوج إعجاب، وكلها تعمل بلوحة المفاتيح."
+    },
+    "tags": ["rating", "stars", "feedback", "input"],
+    "height": 560,
+    "bytes": 12475
+  },
+  {
+    "slug": "progress-bars",
+    "category": "ui-elements",
+    "name": {
+      "en": "Progress indicators",
+      "ar": "مؤشرات التقدم"
+    },
+    "summary": {
+      "en": "Determinate, indeterminate, segmented and circular.",
+      "ar": "محدد وغير محدد ومقسَّم ودائري."
+    },
+    "tags": ["progress", "loading", "bar", "indicator"],
+    "height": 620,
+    "bytes": 9542
+  },
+  {
+    "slug": "colour-swatch-picker",
+    "category": "ui-elements",
+    "name": {
+      "en": "Colour picker",
+      "ar": "منتقي الألوان"
+    },
+    "summary": {
+      "en": "Swatch grid, recent colours and a hex field.",
+      "ar": "شبكة عينات وألوان حديثة وحقل hex."
+    },
+    "tags": ["colour", "picker", "swatches", "input"],
+    "height": 600,
+    "bytes": 9789
+  },
+  {
+    "slug": "cookie-consent-banner",
+    "category": "ui-elements",
+    "name": {
+      "en": "Cookie consent banner",
+      "ar": "شريط موافقة الكوكيز"
+    },
+    "summary": {
+      "en": "A bottom banner where rejecting is as easy as accepting.",
+      "ar": "شريط سفلي يكون فيه الرفض بسهولة القبول."
+    },
+    "tags": ["cookies", "consent", "privacy", "banner"],
+    "height": 560,
+    "bytes": 8190
+  },
+  {
+    "slug": "file-upload-card",
+    "category": "ui-elements",
+    "name": {
+      "en": "File cards",
+      "ar": "بطاقات الملفات"
+    },
+    "summary": {
+      "en": "File rows and tiles with type marks and actions.",
+      "ar": "صفوف ومربعات ملفات بعلامات للنوع وإجراءات."
+    },
+    "tags": ["files", "cards", "list", "storage"],
+    "height": 660,
+    "bytes": 16323
+  },
+  {
+    "slug": "hero-section",
+    "category": "ui-elements",
+    "name": {
+      "en": "Hero section",
+      "ar": "قسم رئيسي"
+    },
+    "summary": {
+      "en": "Headline, subhead, two actions and a drawn product shot.",
+      "ar": "عنوان رئيسي وعنوان فرعي وإجراءان وصورة منتج مرسومة."
+    },
+    "tags": ["hero", "landing", "marketing", "header"],
+    "height": 620,
+    "bytes": 9403
+  },
+  {
+    "slug": "feature-grid",
+    "category": "ui-elements",
+    "name": {
+      "en": "Feature grid",
+      "ar": "شبكة المزايا"
+    },
+    "summary": {
+      "en": "Six feature tiles with icons and one-line benefits.",
+      "ar": "ست بطاقات مزايا بأيقونات وفوائد في سطر واحد."
+    },
+    "tags": ["features", "grid", "marketing", "icons"],
+    "height": 640,
+    "bytes": 9786
+  },
+  {
+    "slug": "cta-banner",
+    "category": "ui-elements",
+    "name": {
+      "en": "Call to action banner",
+      "ar": "شريط دعوة للإجراء"
+    },
+    "summary": {
+      "en": "Three closing blocks - gradient, bordered and split.",
+      "ar": "ثلاث كتل ختامية: متدرجة ومؤطرة ومقسومة."
+    },
+    "tags": ["cta", "banner", "conversion", "marketing"],
+    "height": 680,
+    "bytes": 7558
+  },
+  {
+    "slug": "footer-columns",
+    "category": "ui-elements",
+    "name": {
+      "en": "Site footer",
+      "ar": "تذييل الموقع"
+    },
+    "summary": {
+      "en": "Link columns, newsletter, social row and legal line.",
+      "ar": "أعمدة روابط ونشرة بريدية وصف للتواصل الاجتماعي وسطر قانوني."
+    },
+    "tags": ["footer", "navigation", "links", "layout"],
+    "height": 680,
+    "bytes": 8600
+  },
+  {
+    "slug": "logo-cloud",
+    "category": "ui-elements",
+    "name": {
+      "en": "Logo cloud",
+      "ar": "شعارات العملاء"
+    },
+    "summary": {
+      "en": "Customer marks drawn as type, not fetched as images.",
+      "ar": "شعارات العملاء مرسومة بالحروف، لا مجلوبة كصور."
+    },
+    "tags": ["logos", "social-proof", "marketing", "row"],
+    "height": 420,
+    "bytes": 6767
+  },
+  {
+    "slug": "stat-band",
+    "category": "ui-elements",
+    "name": {
+      "en": "Statistics band",
+      "ar": "شريط الأرقام"
+    },
+    "summary": {
+      "en": "Four big numbers with captions and sources.",
+      "ar": "أربعة أرقام كبيرة مع شروح ومصادر."
+    },
+    "tags": ["stats", "numbers", "marketing", "band"],
+    "height": 420,
+    "bytes": 6231
+  },
+  {
+    "slug": "team-grid",
+    "category": "ui-elements",
+    "name": {
+      "en": "Team grid",
+      "ar": "شبكة الفريق"
+    },
+    "summary": {
+      "en": "People cards with role, location and contact links.",
+      "ar": "بطاقات أشخاص بالمنصب والموقع وروابط التواصل."
+    },
+    "tags": ["team", "people", "about", "grid"],
+    "height": 640,
+    "bytes": 17910
+  },
+  {
+    "slug": "gallery-grid",
+    "category": "ui-elements",
+    "name": {
+      "en": "Image gallery grid",
+      "ar": "شبكة معرض الصور"
+    },
+    "summary": {
+      "en": "Masonry-ish grid with hover captions and a count badge.",
+      "ar": "شبكة شبه متدرجة بتعليقات عند التمرير وشارة عدد."
+    },
+    "tags": ["gallery", "grid", "images", "masonry"],
+    "height": 660,
+    "bytes": 7498
+  },
+  {
+    "slug": "carousel-slider",
+    "category": "ui-elements",
+    "name": {
+      "en": "Carousel",
+      "ar": "شريط عرض متحرك"
+    },
+    "summary": {
+      "en": "Scroll-snap slides with dots, arrows and no library.",
+      "ar": "شرائح بالتمرير المنضبط مع نقاط وأسهم ودون مكتبات."
+    },
+    "tags": ["carousel", "slider", "scroll-snap", "gallery"],
+    "height": 600,
+    "bytes": 8636
+  },
+  {
+    "slug": "video-player-card",
+    "category": "ui-elements",
+    "name": {
+      "en": "Video player card",
+      "ar": "بطاقة مشغل فيديو"
+    },
+    "summary": {
+      "en": "Poster, scrub bar, time and full player controls.",
+      "ar": "صورة غلاف وشريط تقدم ووقت وعناصر تحكم كاملة."
+    },
+    "tags": ["video", "player", "media", "controls"],
+    "height": 560,
+    "bytes": 9346
+  },
+  {
+    "slug": "audio-player-card",
+    "category": "ui-elements",
+    "name": {
+      "en": "Audio player card",
+      "ar": "بطاقة مشغل صوت"
+    },
+    "summary": {
+      "en": "Waveform scrubber with transport controls.",
+      "ar": "شريط تقدم على شكل موجة صوتية مع أزرار التشغيل."
+    },
+    "tags": ["audio", "player", "waveform", "media"],
+    "height": 520,
+    "bytes": 9626
+  },
+  {
+    "slug": "chat-bubbles",
+    "category": "ui-elements",
+    "name": {
+      "en": "Chat conversation",
+      "ar": "محادثة"
+    },
+    "summary": {
+      "en": "Message bubbles with status ticks, typing and a composer.",
+      "ar": "فقاعات رسائل بعلامات الحالة ومؤشر الكتابة وحقل الإرسال."
+    },
+    "tags": ["chat", "messaging", "bubbles", "conversation"],
+    "height": 700,
+    "bytes": 10720
+  },
+  {
+    "slug": "comment-thread",
+    "category": "ui-elements",
+    "name": {
+      "en": "Comment thread",
+      "ar": "سلسلة التعليقات"
+    },
+    "summary": {
+      "en": "Nested replies with votes, author badges and actions.",
+      "ar": "ردود متداخلة مع تصويت وشارات للكاتب وإجراءات."
+    },
+    "tags": ["comments", "thread", "discussion", "replies"],
+    "height": 700,
+    "bytes": 15796
+  },
+  {
+    "slug": "tag-input",
+    "category": "ui-elements",
+    "name": {
+      "en": "Tag input",
+      "ar": "حقل الوسوم"
+    },
+    "summary": {
+      "en": "Chips created on Enter, removed on Backspace.",
+      "ar": "شارات تُنشأ بـ Enter وتُحذف بـ Backspace."
+    },
+    "tags": ["tags", "chips", "input", "multi-value"],
+    "height": 560,
+    "bytes": 8282
+  },
+  {
+    "slug": "multi-select-list",
+    "category": "ui-elements",
+    "name": {
+      "en": "Multi-select list",
+      "ar": "قائمة اختيار متعدد"
+    },
+    "summary": {
+      "en": "Searchable checkbox list with a selected summary.",
+      "ar": "قائمة مربعات اختيار قابلة للبحث مع ملخص المحدد."
+    },
+    "tags": ["multi-select", "listbox", "filter", "checkbox"],
+    "height": 620,
+    "bytes": 8765
+  },
+  {
+    "slug": "context-menu",
+    "category": "ui-elements",
+    "name": {
+      "en": "Context menu",
+      "ar": "قائمة السياق"
+    },
+    "summary": {
+      "en": "Right-click menu that positions itself at the pointer.",
+      "ar": "قائمة النقر الأيمن تتموضع عند المؤشر."
+    },
+    "tags": ["context-menu", "right-click", "menu", "desktop"],
+    "height": 560,
+    "bytes": 9063
+  },
+  {
+    "slug": "drawer-panel",
+    "category": "ui-elements",
+    "name": {
+      "en": "Slide-over drawer",
+      "ar": "لوحة جانبية منزلقة"
+    },
+    "summary": {
+      "en": "Side panel with a scrim, header and pinned footer.",
+      "ar": "لوحة جانبية بطبقة تعتيم ورأس وتذييل مثبت."
+    },
+    "tags": ["drawer", "slide-over", "panel", "overlay"],
+    "height": 600,
+    "bytes": 10955
+  },
+  {
+    "slug": "split-button",
+    "category": "ui-elements",
+    "name": {
+      "en": "Split button",
+      "ar": "زر مقسوم"
+    },
+    "summary": {
+      "en": "A default action joined to a menu of alternatives.",
+      "ar": "إجراء افتراضي متصل بقائمة من البدائل."
+    },
+    "tags": ["split-button", "dropdown", "actions", "menu"],
+    "height": 520,
+    "bytes": 12180
+  },
+  {
+    "slug": "announcement-bar",
+    "category": "ui-elements",
+    "name": {
+      "en": "Announcement bar",
+      "ar": "شريط إعلان"
+    },
+    "summary": {
+      "en": "Top-of-page strip with a link and a dismiss.",
+      "ar": "شريط أعلى الصفحة برابط وزر إغلاق."
+    },
+    "tags": ["announcement", "banner", "top-bar", "marketing"],
+    "height": 560,
+    "bytes": 8843
+  }
+]

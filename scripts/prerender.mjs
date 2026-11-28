@@ -14,16 +14,18 @@ const template = await readFile(templatePath, 'utf8')
 
 // Preload the font subset each page needs (font-display: optional relies on it arriving early).
 const assets = await readdir(join(buildDir, 'assets'))
-const fontFile = (subset) => {
+const fontFile = (subset, weight) => {
   const name = assets.find((f) =>
-    f.startsWith(`readex-pro-${subset}-wght-normal-`),
+    f.startsWith(`ibm-plex-sans-arabic-${subset}-${weight}-normal-`),
   )
-  if (!name) throw new Error(`font subset ${subset} missing from build`)
+  if (!name) throw new Error(`font ${subset} ${weight} missing from build`)
   return `<link rel="preload" href="/assets/${name}" as="font" type="font/woff2" crossorigin />`
 }
+// English: body (400) + headings (600), both ~20 KB.
+// Arabic files are ~2x larger: preload only body text (the usual LCP element); 600 loads normally.
 const fontPreloads = {
-  en: fontFile('latin'),
-  ar: `${fontFile('arabic')}\n    ${fontFile('latin')}`, // brand name is Latin
+  en: `${fontFile('latin', 400)}\n    ${fontFile('latin', 600)}`,
+  ar: fontFile('arabic', 400),
 }
 
 function fill(lang, dir, headTags, body) {

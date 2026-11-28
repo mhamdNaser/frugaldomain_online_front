@@ -1,4 +1,4 @@
-import { toolContent } from './content/tools.ts'
+import { toolText } from './content/tools.ts'
 import {
   defaultLocale,
   dirOf,
@@ -7,7 +7,13 @@ import {
   type Locale,
   type UiKey,
 } from './i18n.ts'
-import { pathFor, withLocale, type AccountPage, type Route } from './routes.ts'
+import {
+  pathFor,
+  withLocale,
+  type AccountPage,
+  type AdminPage,
+  type Route,
+} from './routes.ts'
 import { owner, siteUrl } from './site.ts'
 import { pageContent } from './content/pages.ts'
 
@@ -22,6 +28,13 @@ export interface PageHead {
 }
 
 const ogLocale: Record<Locale, string> = { en: 'en_US', ar: 'ar_AR' }
+
+export const adminTitleKey = {
+  overview: 'adminOverview',
+  users: 'adminUsers',
+  messages: 'adminMessages',
+  security: 'adminSecurity',
+} as const satisfies Record<AdminPage, UiKey>
 
 export const accountTitleKey = {
   overview: 'accountTitle',
@@ -112,6 +125,19 @@ export function pageHead(route: Route): PageHead {
     }
   }
 
+  if (route.kind === 'admin') {
+    // Private page: prerendered with noindex, no structured data.
+    return {
+      lang: locale,
+      dir: dirOf(locale),
+      title: `${t(locale, adminTitleKey[route.page])} | ${t(locale, 'adminTitle')}`,
+      description: t(locale, 'accountDescription'),
+      canonical,
+      alternates,
+      jsonLd: [],
+    }
+  }
+
   if (route.kind === 'account') {
     // Private page: prerendered with noindex (see prerender.mjs), no structured data.
     const title = t(locale, accountTitleKey[route.page])
@@ -126,7 +152,7 @@ export function pageHead(route: Route): PageHead {
     }
   }
 
-  const content = toolContent[locale][route.slug]
+  const content = toolText(locale, route.slug)
   return {
     lang: locale,
     dir: dirOf(locale),

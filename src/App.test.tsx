@@ -15,14 +15,16 @@ test('home page lists every tool and links to the other language', () => {
   ).toBe('/ar/')
 })
 
-test('Arabic tool page shows its content sections in Arabic', () => {
+test('Arabic tool page shows its content sections in Arabic', async () => {
   render(
     <App route={{ kind: 'tool', locale: 'ar', slug: 'qr-code-generator' }} />,
   )
   expect(
     screen.getByRole('heading', { level: 1, name: 'مولّد رموز QR' }),
   ).toBeDefined()
-  expect(screen.getByRole('heading', { name: 'أسئلة شائعة' })).toBeDefined()
+  expect(
+    await screen.findByRole('heading', { name: 'أسئلة شائعة' }),
+  ).toBeDefined()
 })
 
 test('unknown route renders the bilingual 404', () => {

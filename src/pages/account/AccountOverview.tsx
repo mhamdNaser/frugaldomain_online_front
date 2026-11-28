@@ -7,7 +7,7 @@ import {
   useMe,
   useToggleFavorite,
 } from '../../api/queries.ts'
-import { toolContent } from '../../content/tools.ts'
+import { toolText } from '../../content/tools.ts'
 import { t, type Locale } from '../../i18n.ts'
 import { pathFor } from '../../routes.ts'
 import { formError } from './errors.ts'
@@ -47,6 +47,16 @@ export function AccountOverview({ locale }: { locale: Locale }) {
         <output className="notice">{t(locale, 'verifiedNotice')}</output>
       )}
       <p>{t(locale, 'signedInAs', { name: user.name, email: user.email })}</p>
+      {user.is_admin && (
+        <p>
+          <a
+            className="button"
+            href={pathFor({ kind: 'admin', locale, page: 'overview' })}
+          >
+            {t(locale, 'adminTitle')}
+          </a>
+        </p>
+      )}
 
       {!user.email_verified && (
         <div className="notice">
@@ -78,7 +88,7 @@ export function AccountOverview({ locale }: { locale: Locale }) {
             {favorites.data.map((slug) => (
               <li key={slug}>
                 <a href={pathFor({ kind: 'tool', locale, slug })}>
-                  {toolContent[locale][slug].name}
+                  {toolText(locale, slug).name}
                 </a>
                 <button
                   type="button"
@@ -88,7 +98,7 @@ export function AccountOverview({ locale }: { locale: Locale }) {
                   {t(locale, 'remove')}
                   <span className="visually-hidden">
                     {' '}
-                    {toolContent[locale][slug].name}
+                    {toolText(locale, slug).name}
                   </span>
                 </button>
               </li>

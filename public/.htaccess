@@ -40,7 +40,7 @@ ErrorDocument 404 /404.html
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
   Header always set X-Frame-Options "DENY"
   # Google hosts are only contacted after the visitor accepts analytics (see src/analytics.ts).
-  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self'; img-src 'self' data: blob: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'sha256-BWSuHmnAKFa5J5AGb6pxiMoCuyeL4aojv2GEhxDBK/g=' https://www.googletagmanager.com; style-src 'self'; img-src 'self' data: blob: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
   # HSTS only when served over HTTPS. Add includeSubDomains/preload only after every subdomain is HTTPS.
   Header always set Strict-Transport-Security "max-age=31536000" "expr=%{HTTPS} == 'on'"
 
@@ -52,7 +52,7 @@ ErrorDocument 404 /404.html
   <FilesMatch "\.html$">
     Header set Cache-Control "no-cache"
   </FilesMatch>
-  <FilesMatch "^(robots\.txt|sitemap\.xml|favicon\.svg|site\.webmanifest|og-image\.png|apple-touch-icon\.png|icon-.+\.png)$">
+  <FilesMatch "^(theme\.js|robots\.txt|sitemap\.xml|favicon\.svg|site\.webmanifest|og-image\.png|apple-touch-icon\.png|icon-.+\.png)$">
     Header set Cache-Control "public, max-age=3600"
   </FilesMatch>
 </IfModule>

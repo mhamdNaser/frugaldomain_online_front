@@ -22,6 +22,11 @@ const ContactPage = lazy(() =>
   import('./pages/ContactPage.tsx').then((m) => ({ default: m.ContactPage })),
 )
 
+// Super admin dashboard: only admins ever download this chunk.
+const AdminPage = lazy(() =>
+  import('./pages/admin/AdminPage.tsx').then((m) => ({ default: m.AdminPage })),
+)
+
 /** `route === null` renders the bilingual 404 page. */
 export function App({ route }: { route: Route | null }) {
   const [queryClient] = useState(createQueryClient)
@@ -40,6 +45,11 @@ export function App({ route }: { route: Route | null }) {
             ) : (
               <InfoPage locale={route.locale} page={route.page} />
             )}
+          </Suspense>
+        )}
+        {route.kind === 'admin' && (
+          <Suspense fallback={null}>
+            <AdminPage locale={route.locale} page={route.page} />
           </Suspense>
         )}
         {route.kind === 'account' && (

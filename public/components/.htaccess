@@ -1,0 +1,27 @@
+# Component templates and the playground sandbox (/components/**).
+#
+# These are standalone HTML documents with inline <style>, style="" and
+# <script>, shown inside <iframe sandbox="allow-scripts"> on our own tool
+# pages. The headers below replace the root ones for this folder only:
+# mod_headers applies this file after the root .htaccess, and "always set"
+# overwrites the same (always) table the root writes to.
+#
+# The CSP "sandbox" directive gives every document here an opaque origin even
+# when it is opened directly in a tab, so its scripts can never read this
+# site's cookies, storage or pages. default-src 'none' blocks every network
+# request (no CDNs, fonts, trackers, fetch). Only our own pages may frame it.
+
+# Own rewrite context: stops the root rules from 301-redirecting
+# /components/<slug>/template.html to an extensionless URL. No rules needed.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set Content-Security-Policy "sandbox allow-scripts; default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data: blob:; font-src data:; frame-ancestors 'self'"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set X-Robots-Tag "noindex"
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>

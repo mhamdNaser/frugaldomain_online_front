@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Preview</title>
+</head>
+<body>
+<script>
+// Playground preview frame. Served with a CSP sandbox (opaque origin, no
+// network), framed by /tools/component-playground with sandbox="allow-scripts".
+// Accepts one {type:'render', html, dir} message from the parent and replaces
+// this document with that markup. document.open() erases this listener, so the
+// parent reloads the frame for every new render (which also clears old timers).
+(function () {
+  var MAX = 500 * 1024;
+  var doc = document;
+  var open = doc.open, write = doc.write, close = doc.close;
+  function onMessage(event) {
+    if (event.source !== window.parent) return;
+    var data = event.data;
+    if (!data || typeof data !== 'object' || data.type !== 'render') return;
+    if (typeof data.html !== 'string' || data.html.length > MAX) return;
+    if (data.dir !== 'ltr' && data.dir !== 'rtl') return;
+    window.removeEventListener('message', onMessage);
+    open.call(doc);
+    write.call(doc, data.html);
+    close.call(doc);
+    if (doc.documentElement) doc.documentElement.dir = data.dir;
+  }
+  window.addEventListener('message', onMessage);
+})();
+</script>
+</body>
+</html>

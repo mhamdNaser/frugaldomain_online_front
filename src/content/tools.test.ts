@@ -1,9 +1,17 @@
 import { describe, expect, test } from 'vitest'
 import { locales } from '../i18n.ts'
-import { related, toolContent, toolSlugs } from './tools.ts'
+import slugsJson from './tool-slugs.json'
+import { catalog, related, toolSlugs, toolText } from './tools.ts'
+
+const details = await Promise.all(
+  toolSlugs.map(
+    async (slug) =>
+      [slug, (await import(`../tools/${slug}/content.ts`)).details] as const,
+  ),
+)
 
 describe.each(locales)('%s tool content', (locale) => {
-  const pages = toolSlugs.map((slug) => toolContent[locale][slug])
+  const pages = toolSlugs.map((slug) => toolText(locale, slug))
 
   test('titles fit in search results (≤ 60 chars) and are unique', () => {
     for (const page of pages) expect(page.title.length).toBeLessThanOrEqual(60)
@@ -18,17 +26,32 @@ describe.each(locales)('%s tool content', (locale) => {
     expect(new Set(pages.map((p) => p.description)).size).toBe(pages.length)
   })
 
-  test('every page has the required sections filled', () => {
-    for (const page of pages) {
-      expect(page.intro.length).toBeGreaterThan(80)
-      expect(page.steps.length).toBeGreaterThanOrEqual(3)
-      expect(page.limits.length).toBeGreaterThanOrEqual(2)
-      expect(page.examples.length).toBeGreaterThanOrEqual(1)
-      expect(page.faq.length).toBeGreaterThanOrEqual(2)
-    }
+  test('names and h1s are unique; intros are substantial', () => {
+    expect(new Set(pages.map((p) => p.name)).size).toBe(pages.length)
+    expect(new Set(pages.map((p) => p.h1)).size).toBe(pages.length)
+    for (const page of pages) expect(page.intro.length).toBeGreaterThan(80)
+  })
+
+  test.each(details)('%s has the required sections filled', (_slug, d) => {
+    const page = d[locale]
+    expect(page.steps.length).toBeGreaterThanOrEqual(3)
+    expect(page.limits.length).toBeGreaterThanOrEqual(2)
+    expect(page.examples.length).toBeGreaterThanOrEqual(1)
+    expect(page.faq.length).toBeGreaterThanOrEqual(2)
   })
 })
 
-test('related tools never point to themselves', () => {
-  for (const slug of toolSlugs) expect(related[slug]).not.toContain(slug)
+test('every tool has a non-empty icon path', () => {
+  for (const slug of toolSlugs) expect(catalog[slug].icon).toMatch(/^M/)
+})
+
+test('related tools never point to themselves and exist', () => {
+  for (const slug of toolSlugs) {
+    expect(related(slug)).not.toContain(slug)
+    expect(related(slug).length).toBeGreaterThan(0)
+  }
+})
+
+test('tool-slugs.json (shared with the backend) matches the catalogue', () => {
+  expect([...slugsJson].sort()).toEqual([...toolSlugs].sort())
 })

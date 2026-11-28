@@ -1,4 +1,5 @@
 // SEO gate for ../build. Exits 1 on any violation. Runs as the last step of `npm run build`.
+import { createHash } from 'node:crypto'
 import { readdir, readFile } from 'node:fs/promises'
 import { join, relative, resolve, sep } from 'node:path'
 
@@ -10,11 +11,16 @@ async function htmlFiles(dir) {
   const entries = await readdir(dir, { withFileTypes: true })
   const nested = await Promise.all(
     entries.map((e) =>
-      e.isDirectory()
-        ? htmlFiles(join(dir, e.name))
-        : e.name.endsWith('.html')
-          ? [join(dir, e.name)]
-          : [],
+      // build/components/** are sandboxed component templates, not site pages: they
+      // carry inline scripts/styles under their own CSP (public/components/.htaccess:
+      // CSP sandbox, default-src 'none', noindex), so the page checks do not apply.
+      dir === buildDir && e.isDirectory() && e.name === 'components'
+        ? []
+        : e.isDirectory()
+          ? htmlFiles(join(dir, e.name))
+          : e.name.endsWith('.html')
+            ? [join(dir, e.name)]
+            : [],
     ),
   )
   return nested.flat()
@@ -34,6 +40,19 @@ const urlFor = (file) => {
   return `${origin}/${rel.replace(/index\.html$/, '').replace(/\.html$/, '')}`
 }
 
+// Every inline <script> must be allowed by its sha256 in the CSP, or browsers block it.
+const htaccess = await readFile(join(buildDir, '.htaccess'), 'utf8')
+const cspHashes = new Set(
+  [...htaccess.matchAll(/'(sha256-[A-Za-z0-9+/=]+)'/g)].map((m) => m[1]),
+)
+const checkInlineScripts = (name, html) => {
+  for (const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g)) {
+    const hash = `sha256-${createHash('sha256').update(m[1]).digest('base64')}`
+    if (!cspHashes.has(hash))
+      fail(`${name}: inline script hash ${hash} missing from CSP`)
+  }
+}
+
 const pages = new Map() // canonical → { lang, alternates }
 const titles = new Map()
 const descriptions = new Map()
@@ -45,6 +64,10 @@ if (await readFile(join(buildDir, 'index.html')).catch(() => null))
 for (const file of await htmlFiles(buildDir)) {
   const html = await readFile(file, 'utf8')
   const name = relative(buildDir, file)
+  checkInlineScripts(name, html)
+  // style-src 'self' blocks style="..." attributes: they would silently not apply.
+  if (/<[a-z][^>]*\sstyle="/i.test(html))
+    fail(`${name}: inline style attribute (blocked by CSP)`)
 
   if (name === '404.html') {
     if (!/<meta name="robots" content="noindex"/.test(html))
@@ -60,8 +83,8 @@ for (const file of await htmlFiles(buildDir)) {
   if (dir !== (lang === 'ar' ? 'rtl' : 'ltr'))
     fail(`${name}: dir="${dir}" for lang="${lang}"`)
 
-  // Private app pages (account): must be noindex and must stay out of the sitemap.
-  if (/\/account(\/|$)/.test(new URL(expected).pathname)) {
+  // Private app pages (account, admin): must be noindex and must stay out of the sitemap.
+  if (/\/(account|admin)(\/|$)/.test(new URL(expected).pathname)) {
     if (!/<meta name="robots" content="noindex/.test(html))
       fail(`${name}: private page without noindex`)
     privateUrls.add(expected)
