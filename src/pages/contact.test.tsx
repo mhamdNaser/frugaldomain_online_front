@@ -47,9 +47,9 @@ test('contact form sends the message (with an empty honeypot) and confirms', asy
 test('contact page shows the email and the developer profiles', async () => {
   render(<App route={{ kind: 'page', locale: 'ar', page: 'contact' }} />)
   const email = await screen.findByRole('link', {
-    name: 'medo@frugaldomain.site',
+    name: 'info@frugaldomain.online',
   })
-  expect(email.getAttribute('href')).toBe('mailto:medo@frugaldomain.site')
+  expect(email.getAttribute('href')).toBe('mailto:info@frugaldomain.online')
   expect(
     screen.getAllByRole('link', { name: 'GitHub' })[0]!.getAttribute('href'),
   ).toBe('https://github.com/mhamdNaser')

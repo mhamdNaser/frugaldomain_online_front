@@ -3,10 +3,10 @@ export const siteUrl: string = (
   import.meta.env.VITE_SITE_URL ?? 'https://frugaldomain.online'
 ).replace(/\/$/, '')
 
-/** Site owner, taken from the previous project (Desktop/frugaldomain). */
+/** Site owner. email is the public inbox; the contact form also lands there (CONTACT_INBOX). */
 export const owner = {
   name: 'Muhammed Nasser Edden',
-  email: 'medo@frugaldomain.site',
+  email: 'info@frugaldomain.online',
   github: 'https://github.com/mhamdNaser',
   linkedin: 'https://www.linkedin.com/in/muhammed-naser-edden',
 } as const

@@ -18,7 +18,7 @@ export interface PageContent {
 }
 
 /** Shown on Privacy and Terms; bump when the text changes. */
-export const legalUpdated = '2026-11-27'
+export const legalUpdated = '2026-11-28'
 
 // Privacy and Terms describe what the code actually does (see docs/SECURITY_ARCHITECTURE.md).
 // Not legal advice: have them reviewed for your country before launch.
@@ -131,7 +131,7 @@ export const pageContent: Record<Locale, Record<SitePage, PageContent>> = {
         {
           heading: 'Who we are',
           paragraphs: [
-            'Frugal Domain Online is run by Muhammed Nasser Edden. For any privacy question, email medo@frugaldomain.site.',
+            'Frugal Domain Online is run by Muhammed Nasser Edden. For any privacy question, email info@frugaldomain.online.',
           ],
         },
         {
@@ -186,7 +186,7 @@ export const pageContent: Record<Locale, Record<SitePage, PageContent>> = {
         {
           heading: 'Your rights',
           paragraphs: [
-            'You can ask for a copy of your data, ask us to correct it, or ask us to delete your account and everything linked to it. Email medo@frugaldomain.site from the address on your account and we will reply within 30 days.',
+            'You can ask for a copy of your data, ask us to correct it, or ask us to delete your account and everything linked to it. Email info@frugaldomain.online from the address on your account and we will reply within 30 days.',
           ],
         },
         {
@@ -245,7 +245,7 @@ export const pageContent: Record<Locale, Record<SitePage, PageContent>> = {
         {
           heading: 'Changes',
           paragraphs: [
-            'We may update these terms. The date at the bottom of this page shows the latest version. Questions: medo@frugaldomain.site.',
+            'We may update these terms. The date at the bottom of this page shows the latest version. Questions: info@frugaldomain.online.',
           ],
         },
       ],
@@ -359,7 +359,7 @@ export const pageContent: Record<Locale, Record<SitePage, PageContent>> = {
         {
           heading: 'من نحن',
           paragraphs: [
-            'يدير Frugal Domain Online محمد ناصر الدين. لأي سؤال عن الخصوصية راسل medo@frugaldomain.site.',
+            'يدير Frugal Domain Online محمد ناصر الدين. لأي سؤال عن الخصوصية راسل info@frugaldomain.online.',
           ],
         },
         {
@@ -414,7 +414,7 @@ export const pageContent: Record<Locale, Record<SitePage, PageContent>> = {
         {
           heading: 'حقوقك',
           paragraphs: [
-            'يمكنك طلب نسخة من بياناتك أو تصحيحها أو حذف حسابك وكل ما يرتبط به. راسل medo@frugaldomain.site من البريد المسجّل في حسابك وسنرد خلال 30 يومًا.',
+            'يمكنك طلب نسخة من بياناتك أو تصحيحها أو حذف حسابك وكل ما يرتبط به. راسل info@frugaldomain.online من البريد المسجّل في حسابك وسنرد خلال 30 يومًا.',
           ],
         },
         {
@@ -473,7 +473,7 @@ export const pageContent: Record<Locale, Record<SitePage, PageContent>> = {
         {
           heading: 'التغييرات',
           paragraphs: [
-            'قد نحدّث هذه الشروط، ويوضح التاريخ أسفل الصفحة أحدث نسخة. للأسئلة: medo@frugaldomain.site.',
+            'قد نحدّث هذه الشروط، ويوضح التاريخ أسفل الصفحة أحدث نسخة. للأسئلة: info@frugaldomain.online.',
           ],
         },
       ],
