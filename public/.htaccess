@@ -10,6 +10,13 @@ ErrorDocument 404 /404.html
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
+  # API: /api/* goes to Laravel, whose code lives outside public_html
+  # (front controller laravel-api.php, see docs/DEPLOYMENT.md). First, so no
+  # static rule below can touch an API URL. Pass the auth header through.
+  RewriteCond %{HTTP:Authorization} .
+  RewriteRule ^api(/|$) - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+  RewriteRule ^api(/|$) laravel-api.php [L]
+
   # One URL per page: /x/index.html → /x/ and /x/page.html → /x/page (301).
   RewriteCond %{THE_REQUEST} \s/+([^?\s]*?)index\.html[\s?]
   RewriteRule ^ /%1 [R=301,L]
